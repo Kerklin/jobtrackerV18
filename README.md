@@ -2,7 +2,7 @@
 
 > ⚠️ **Email not usable: cannot reach Gmail (SMTPServerDisconnected) – see SETUP.md, 'Email problems'**
 
-**220 open jobs** · updated 2026-11-29 · six agents check every 5 minutes · sources working today: 2 of 12 · AI today: 0 of 130 requests
+**221 open jobs** · updated 2026-11-29 · six agents check every 5 minutes · sources working today: 4 of 12 · AI today: 0 of 130 requests
 
 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting. Fit scores, application packs and employer emails are delivered privately to your Gmail and are not shown here.
 
@@ -48,6 +48,7 @@
 | [Field Monitoring Engineer](https://reliefweb.int/job/4219684/field-monitoring-engineer) | via ReliefWeb · engineer | 2026-12-31 | 32 days | 🟢 High |
 | [Project Manager](https://reliefweb.int/job/4240232/project-manager) 🆕 | via ReliefWeb · infrastructure | 2027-01-10 | 42 days | 🟢 High |
 | [Housing Counseling Program Manager](https://reliefweb.int/job/4238191/housing-counseling-program-manager) | via ReliefWeb · shelter | 2027-01-31 | 63 days | 🟢 High |
+| [WASH ADVISOR, ADEN, YEMEN](https://unjobs.org/vacancies/1795928512176) 🆕 | via UNjobs · construction | – | check | 🟢 High |
 | [E T Consultant - Coastal Infrastructure Engineer, New Delhi](https://unjobs.org/vacancies/1795842068853) 🆕 | via UNjobs · construction | – | check | 🟢 High |
 | [WASH Officer (NO-1), TA (129 days), #139653, Maiduguri, Nigeria - WCAR](https://unjobs.org/vacancies/1795798843261) 🆕 | via UNjobs · construction | – | check | 🟢 High |
 | [Health Project Manager, Palestine](https://unjobs.org/vacancies/1795755693218) 🆕 | via UNjobs · construction | – | check | 🟢 High |

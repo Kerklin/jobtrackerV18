@@ -18,7 +18,7 @@
     "muted": ""
    },
    "ReliefWeb · engineer": {
-    "last_ok": "2026-11-28",
+    "last_ok": "2026-11-29",
     "muted": ""
    },
    "ReliefWeb · Bosnia and Herzegovina": {
@@ -42,7 +42,7 @@
     "muted": ""
    },
    "UNjobs · construction": {
-    "last_ok": "2026-11-28",
+    "last_ok": "2026-11-29",
     "muted": ""
    },
    "UNOPS careers": {
@@ -52,6 +52,15 @@
   }
  },
  "jobs": [
+  {
+   "title": "WASH ADVISOR, ADEN, YEMEN",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1795928512176",
+   "deadline": "",
+   "fit": "High",
+   "found": "2026-11-29",
+   "status": "open"
+  },
   {
    "title": "Associate Platform Engineer",
    "info": "via unvacancies · engineering",
