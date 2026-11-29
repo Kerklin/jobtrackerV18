@@ -2,7 +2,7 @@
 
 > ⚠️ **Email not usable: cannot reach Gmail (SMTPServerDisconnected) – see SETUP.md, 'Email problems'**
 
-**221 open jobs** · updated 2026-11-29 · six agents check every 5 minutes · sources working today: 6 of 12 · AI today: 0 of 130 requests
+**224 open jobs** · updated 2026-11-29 · six agents check every 5 minutes · sources working today: 6 of 12 · AI today: 0 of 130 requests
 
 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting. Fit scores, application packs and employer emails are delivered privately to your Gmail and are not shown here.
 
@@ -27,6 +27,7 @@
 | [Civil Engineer](https://unvacancies.org/jobs/civil-engineer-OPS-5183) | via unvacancies · engineering | 2026-12-02 | 🔴 3 days | 🟢 High |
 | [RISE Digital Infrastructure Consultant, Nationals only, 12 months, Nairobi, office-based + travel](https://unvacancies.org/jobs/rise-digital-infrastructure-consultant-nationals-only-12-months-nairobi-office-based-travel-F-597114) | via unvacancies · engineering | 2026-12-03 | 🔴 4 days | 🟢 High |
 | [Lead Civil Engineer](https://unvacancies.org/jobs/lead-civil-engineer-OPS-5097) | via unvacancies · UNOPS | 2026-12-03 | 🔴 4 days | 🟢 High |
+| [Energy Engineer, Kiribati](https://unjobs.org/vacancies/1795850270451) 🆕 | via UNjobs · construction | 2026-12-04 | 🔴 5 days | 🟢 High |
 | [Programme Manager, Energy & Investment Planning](https://unvacancies.org/jobs/programme-manager-energy-and-investment-planning-OPS-5284) | via unvacancies · UNOPS | 2026-12-04 | 🔴 5 days | 🟢 High |
 | [Protection from Violence (PFV) Project Manager North-East Syria](https://reliefweb.int/job/4240125/protection-violence-pfv-project-manager-north-east-syria) 🆕 | via ReliefWeb · shelter | 2026-12-05 | 🔴 6 days | 🟢 High |
 | [Protection from Violence (PFV) Project Manager North-West Syria](https://reliefweb.int/job/4240124/protection-violence-pfv-project-manager-north-west-syria) 🆕 | via ReliefWeb · shelter | 2026-12-05 | 🔴 6 days | 🟢 High |
@@ -160,6 +161,8 @@
 | [Consultance – Gestionnaire Technique de Projets d’Abri – Shelter Research Unit (SRU) – Afrique de l’Est (AE)](https://reliefweb.int/job/4240135/consultance-gestionnaire-technique-de-projets-dabri-shelter-research-unit-sru-afrique-de-lest-ae) | via ReliefWeb · construction | 2026-12-15 | 16 days | 🟡 Medium |
 | [Project Manager - Ukraine](https://reliefweb.int/job/4240143/project-manager-ukraine) 🆕 | via ReliefWeb · infrastructure | 2026-12-16 | 17 days | 🟡 Medium |
 | [Social Housing Policy and Strategy Consultant](https://reliefweb.int/job/4239800/social-housing-policy-and-strategy-consultant) | via ReliefWeb · shelter | 2026-12-30 | 31 days | 🟡 Medium |
+| [Individual Consultants for the development of the WASH Emergency Response Roster for deployment to various locations in Mozambique (Open to Mozambican nationals only)](https://unjobs.org/vacancies/1795971642416) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |
+| [Senior Renewable Energy Engineer, Amman](https://unjobs.org/vacancies/1795953642710) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |
 | [Project Manager, Interconnection Projects & Grid Infrastructure Delivery (Sr. or Staff)](https://unjobs.org/vacancies/1795582870177) | via UNjobs · construction | – | check | 🟡 Medium |
 | [Construction Management Engineer, Tshikapa, Democratic Republic Of Congo](https://unjobs.org/vacancies/1795161687773) | via UNjobs · construction | – | check | 🟡 Medium |
 | [Construction Management Engineer, Bukavu, Democratic Republic of Congo](https://unjobs.org/vacancies/1795176082720) | via UNjobs · construction | – | check | 🟡 Medium |
