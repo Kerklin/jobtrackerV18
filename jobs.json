@@ -2,7 +2,7 @@
  "meta": {
   "sources": {
    "ReliefWeb · construction": {
-    "last_ok": "2026-11-29",
+    "last_ok": "2026-12-01",
     "muted": ""
    },
    "ReliefWeb · infrastructure": {
@@ -26,7 +26,7 @@
     "muted": ""
    },
    "unvacancies · engineering": {
-    "last_ok": "2026-11-29",
+    "last_ok": "2026-12-01",
     "muted": ""
    },
    "unvacancies · UNOPS": {
@@ -52,6 +52,105 @@
   }
  },
  "jobs": [
+  {
+   "title": "Civil Site Engineer (Rehabilitation of Wastewater Pump Stations, Networks and Stormwater Basins)",
+   "info": "via ReliefWeb · construction",
+   "link": "https://reliefweb.int/job/4240423/civil-site-engineer-rehabilitation-wastewater-pump-stations-networks-and-stormwater-basins",
+   "deadline": "2026-12-08",
+   "fit": "Medium",
+   "found": "2026-12-01",
+   "status": "open"
+  },
+  {
+   "title": "Construction Specialist, TA (6 months)",
+   "info": "via unvacancies · engineering",
+   "link": "https://unvacancies.org/jobs/construction-specialist-p-3-ta-6-months-139703-abuja-nigeria-wcar-F-597310",
+   "deadline": "2026-12-08",
+   "fit": "High",
+   "found": "2026-12-01",
+   "status": "open"
+  },
+  {
+   "title": "Facilities Management Assistant (Architecture)",
+   "info": "via unvacancies · engineering",
+   "link": "https://unvacancies.org/jobs/facilities-management-assistant-architecture-N-289343",
+   "deadline": "2026-12-06",
+   "fit": "High",
+   "found": "2026-12-01",
+   "status": "open"
+  },
+  {
+   "title": "Site Engineer- Limited Duration Contract (LDC)- Area Office Jerusalem- For Internal & External Candidates- Project Funded",
+   "info": "via unvacancies · engineering",
+   "link": "https://unvacancies.org/jobs/site-engineer-limited-duration-contract-ldc-area-office-jerusalem-for-internal-external-candidates-p-A-289088",
+   "deadline": "2026-12-13",
+   "fit": "Medium",
+   "found": "2026-12-01",
+   "status": "open"
+  },
+  {
+   "title": "Construction Management Senior Associate Engineer",
+   "info": "via unvacancies · engineering",
+   "link": "https://unvacancies.org/jobs/construction-management-senior-associate-engineer-OPS-4972",
+   "deadline": "2026-12-15",
+   "fit": "High",
+   "found": "2026-12-01",
+   "status": "open"
+  },
+  {
+   "title": "Site Engineer",
+   "info": "via unvacancies · engineering",
+   "link": "https://unvacancies.org/jobs/site-engineer-N-289220",
+   "deadline": "2026-12-06",
+   "fit": "Low",
+   "found": "2026-12-01",
+   "status": "open"
+  },
+  {
+   "title": "Facilities Management Assistant (Accommodation)",
+   "info": "via unvacancies · engineering",
+   "link": "https://unvacancies.org/jobs/facilities-management-assistant-accommodation-N-289221",
+   "deadline": "2026-12-06",
+   "fit": "Low",
+   "found": "2026-12-01",
+   "status": "open"
+  },
+  {
+   "title": "Facilities Management Assistant (Electrician)",
+   "info": "via unvacancies · engineering",
+   "link": "https://unvacancies.org/jobs/facilities-management-assistant-electrician-N-289346",
+   "deadline": "2026-12-06",
+   "fit": "Low",
+   "found": "2026-12-01",
+   "status": "open"
+  },
+  {
+   "title": "Engineer",
+   "info": "via unvacancies · engineering",
+   "link": "https://unvacancies.org/jobs/engineer-N-289358",
+   "deadline": "2026-12-06",
+   "fit": "Low",
+   "found": "2026-12-01",
+   "status": "open"
+  },
+  {
+   "title": "Cloud Infrastructure and DevOps Engineer – Multi-Hazard Early Warning Platform",
+   "info": "via unvacancies · engineering",
+   "link": "https://unvacancies.org/jobs/cloud-infrastructure-and-devops-engineer-multi-hazard-early-warning-platform-21274439",
+   "deadline": "2026-12-14",
+   "fit": "Medium",
+   "found": "2026-12-01",
+   "status": "open"
+  },
+  {
+   "title": "Senior Renewable Energy Engineer",
+   "info": "via unvacancies · engineering",
+   "link": "https://unvacancies.org/jobs/senior-renewable-energy-engineer-A-289214",
+   "deadline": "2026-12-12",
+   "fit": "Medium",
+   "found": "2026-12-01",
+   "status": "open"
+  },
   {
    "title": "Civil Engineer",
    "info": "via unvacancies · UNOPS",
