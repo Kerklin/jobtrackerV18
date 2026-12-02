@@ -22,7 +22,7 @@
     "muted": ""
    },
    "ReliefWeb · Bosnia and Herzegovina": {
-    "last_ok": "2026-12-01",
+    "last_ok": "2026-12-02",
     "muted": ""
    },
    "unvacancies · engineering": {
@@ -46,7 +46,7 @@
     "muted": ""
    },
    "UNOPS careers": {
-    "last_ok": "2026-12-01",
+    "last_ok": "2026-12-02",
     "muted": ""
    }
   }
@@ -2402,15 +2402,6 @@
    "status": "open"
   },
   {
-   "title": "Field Engineer Consultant – IOM READY FSM, RMI, ROP",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/consultant-field-engineer-ready-OM-23679",
-   "deadline": "2026-11-01",
-   "fit": "High",
-   "found": "2026-10-19",
-   "status": "open"
-  },
-  {
    "title": "Consultant: Field Engineer (READY), Pohnpei",
    "info": "via UNjobs · construction",
    "link": "https://unjobs.org/vacancies/1792368028760",
@@ -2506,15 +2497,6 @@
    "link": "https://unvacancies.org/jobs/team-leader-it-infrastructure-74940957",
    "deadline": "2026-11-16",
    "fit": "Medium",
-   "found": "2026-10-16",
-   "status": "open"
-  },
-  {
-   "title": "ICT Project Manager",
-   "info": "via unvacancies · UNOPS",
-   "link": "https://unvacancies.org/jobs/ict-project-manager-OPS-4761",
-   "deadline": "2026-11-01",
-   "fit": "High",
    "found": "2026-10-16",
    "status": "open"
   },
