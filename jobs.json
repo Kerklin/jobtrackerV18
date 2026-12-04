@@ -2,7 +2,7 @@
  "meta": {
   "sources": {
    "ReliefWeb · construction": {
-    "last_ok": "2026-12-01",
+    "last_ok": "2026-12-04",
     "muted": ""
    },
    "ReliefWeb · infrastructure": {
@@ -26,7 +26,7 @@
     "muted": ""
    },
    "unvacancies · engineering": {
-    "last_ok": "2026-12-01",
+    "last_ok": "2026-12-04",
     "muted": ""
    },
    "unvacancies · UNOPS": {
@@ -52,6 +52,51 @@
   }
  },
  "jobs": [
+  {
+   "title": "WASH Officer",
+   "info": "via ReliefWeb · construction",
+   "link": "https://reliefweb.int/job/4240931/wash-officer",
+   "deadline": "2026-12-07",
+   "fit": "High",
+   "found": "2026-12-04",
+   "status": "open"
+  },
+  {
+   "title": "WASH Supervisor",
+   "info": "via ReliefWeb · construction",
+   "link": "https://reliefweb.int/job/4240923/wash-supervisor",
+   "deadline": "2026-12-07",
+   "fit": "High",
+   "found": "2026-12-04",
+   "status": "open"
+  },
+  {
+   "title": "Programme Associate (Engineer) SSA6",
+   "info": "via unvacancies · engineering",
+   "link": "https://unvacancies.org/jobs/programme-associate-engineer-ssa6-18025234",
+   "deadline": "2026-12-13",
+   "fit": "Medium",
+   "found": "2026-12-04",
+   "status": "open"
+  },
+  {
+   "title": "Civil Engineer",
+   "info": "via unvacancies · engineering",
+   "link": "https://unvacancies.org/jobs/civil-engineer-N-289629",
+   "deadline": "2026-12-09",
+   "fit": "High",
+   "found": "2026-12-04",
+   "status": "open"
+  },
+  {
+   "title": "Construction Management Associate Engineer",
+   "info": "via unvacancies · engineering",
+   "link": "https://unvacancies.org/jobs/construction-management-associate-engineer-OPS-5214",
+   "deadline": "2026-12-17",
+   "fit": "High",
+   "found": "2026-12-04",
+   "status": "open"
+  },
   {
    "title": "VA26P202V01 Project Manager (IP3), Sarajevo, Bosnia and Herzegovina",
    "info": "via UNjobs · Bosnia and Herzegovina",
@@ -1790,15 +1835,6 @@
    "status": "open"
   },
   {
-   "title": "Civil Engineer, Tripoli",
-   "info": "via UNjobs · construction",
-   "link": "https://unjobs.org/vacancies/1793365860777",
-   "deadline": "2026-11-03",
-   "fit": "Low",
-   "found": "2026-11-01",
-   "status": "open"
-  },
-  {
    "title": "Senior Project Manager",
    "info": "via unvacancies · UNOPS",
    "link": "https://unvacancies.org/jobs/senior-project-manager-OPS-4992",
@@ -2159,24 +2195,6 @@
    "status": "open"
   },
   {
-   "title": "Assistant Architect Design (Architectural Modeling & 3D Visualization)",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/assistant-architect-design-architectural-modeling-3d-visualization-A-286585",
-   "deadline": "2026-11-03",
-   "fit": "Medium",
-   "found": "2026-10-24",
-   "status": "open"
-  },
-  {
-   "title": "Platform Engineer",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/platform-engineer-WB-38774",
-   "deadline": "2026-11-03",
-   "fit": "High",
-   "found": "2026-10-24",
-   "status": "open"
-  },
-  {
    "title": "IC-Technical Engineer (Thai National Only)",
    "info": "via unvacancies · engineering",
    "link": "https://unvacancies.org/jobs/ic-technical-engineer-thai-national-only-IC-50921",
@@ -2192,15 +2210,6 @@
    "deadline": "",
    "fit": "High",
    "found": "2026-10-24",
-   "status": "open"
-  },
-  {
-   "title": "Cities and Climate Change Consultant – Multilevel Climate Action and Housing",
-   "info": "via unvacancies · UN-Habitat",
-   "link": "https://unvacancies.org/jobs/cities-and-climate-change-consultant-multilevel-climate-action-and-housing-t-287020",
-   "deadline": "2026-11-03",
-   "fit": "High",
-   "found": "2026-10-23",
    "status": "open"
   },
   {
