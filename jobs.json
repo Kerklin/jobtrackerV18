@@ -18,7 +18,7 @@
     "muted": ""
    },
    "ReliefWeb · engineer": {
-    "last_ok": "2026-12-04",
+    "last_ok": "2026-12-05",
     "muted": ""
    },
    "ReliefWeb · Bosnia and Herzegovina": {
@@ -42,7 +42,7 @@
     "muted": ""
    },
    "UNjobs · construction": {
-    "last_ok": "2026-12-04",
+    "last_ok": "2026-12-05",
     "muted": ""
    },
    "UNOPS careers": {
@@ -52,6 +52,24 @@
   }
  },
  "jobs": [
+  {
+   "title": "Programme Associate (Engineer) SSA6, Bishkek",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1796360528179",
+   "deadline": "",
+   "fit": "Medium",
+   "found": "2026-12-05",
+   "status": "open"
+  },
+  {
+   "title": "Civil Engineer Expert, Palangkaraya, Indonesia",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1796468022874",
+   "deadline": "",
+   "fit": "Medium",
+   "found": "2026-12-05",
+   "status": "open"
+  },
   {
    "title": "Program Assistant (WASH and Infrastructure)",
    "info": "via ReliefWeb · engineer",

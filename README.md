@@ -2,7 +2,7 @@
 
 > ⚠️ **Email not usable: cannot reach Gmail (SMTPServerDisconnected) – see SETUP.md, 'Email problems'**
 
-**217 open jobs** · updated 2026-12-05 · six agents check every 5 minutes · sources working today: 2 of 12 · AI today: 0 of 130 requests
+**219 open jobs** · updated 2026-12-05 · six agents check every 5 minutes · sources working today: 4 of 12 · AI today: 0 of 130 requests
 
 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting. Fit scores, application packs and employer emails are delivered privately to your Gmail and are not shown here.
 
@@ -148,6 +148,8 @@
 | [Consultance – Gestionnaire Technique de Projets d’Abri – Shelter Research Unit (SRU) – Afrique de l’Est (AE)](https://reliefweb.int/job/4240135/consultance-gestionnaire-technique-de-projets-dabri-shelter-research-unit-sru-afrique-de-lest-ae) | via ReliefWeb · construction | 2026-12-15 | 10 days | 🟡 Medium |
 | [Project Manager - Ukraine](https://reliefweb.int/job/4240143/project-manager-ukraine) | via ReliefWeb · infrastructure | 2026-12-16 | 11 days | 🟡 Medium |
 | [Social Housing Policy and Strategy Consultant](https://reliefweb.int/job/4239800/social-housing-policy-and-strategy-consultant) | via ReliefWeb · shelter | 2026-12-30 | 25 days | 🟡 Medium |
+| [Programme Associate (Engineer) SSA6, Bishkek](https://unjobs.org/vacancies/1796360528179) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |
+| [Civil Engineer Expert, Palangkaraya, Indonesia](https://unjobs.org/vacancies/1796468022874) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |
 | [Shelter & WASH Technical Officer, Dnipro, Ukriane](https://unjobs.org/vacancies/1796317236701) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |
 | [VA26P202V01 Project Manager (IP3), Sarajevo, Bosnia and Herzegovina](https://unjobs.org/vacancies/1796081351342) 🆕 | via UNjobs · Bosnia and Herzegovina | – | check | 🟡 Medium |
 | [Individual Consultants for the development of the WASH Emergency Response Roster for deployment to various locations in Mozambique (Open to Mozambican nationals only)](https://unjobs.org/vacancies/1795971642416) | via UNjobs · construction | – | check | 🟡 Medium |
