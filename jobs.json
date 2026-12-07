@@ -7,7 +7,7 @@
    },
    "ReliefWeb · infrastructure": {
     "last_ok": "2026-12-06",
-    "muted": ""
+    "muted": "2026-12-07T2"
    },
    "ReliefWeb · shelter": {
     "last_ok": "2026-11-28",
@@ -30,7 +30,7 @@
     "muted": ""
    },
    "unvacancies · UNOPS": {
-    "last_ok": "2026-12-06",
+    "last_ok": "2026-12-07",
     "muted": ""
    },
    "unvacancies · UN-Habitat": {
@@ -52,6 +52,24 @@
   }
  },
  "jobs": [
+  {
+   "title": "Senior Project Manager",
+   "info": "via unvacancies · UNOPS",
+   "link": "https://unvacancies.org/jobs/senior-project-manager-OPS-5357",
+   "deadline": "2026-12-21",
+   "fit": "High",
+   "found": "2026-12-07",
+   "status": "open"
+  },
+  {
+   "title": "Senior Project Manager (Implementation)",
+   "info": "via unvacancies · UNOPS",
+   "link": "https://unvacancies.org/jobs/senior-project-manager-implementation-OPS-5463",
+   "deadline": "2026-12-14",
+   "fit": "High",
+   "found": "2026-12-07",
+   "status": "open"
+  },
   {
    "title": "Infrastructure Lead",
    "info": "via ReliefWeb · infrastructure",
