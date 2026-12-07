@@ -22,8 +22,8 @@
     "muted": ""
    },
    "ReliefWeb · Bosnia and Herzegovina": {
-    "last_ok": "2026-12-05",
-    "muted": "2026-12-06T3"
+    "last_ok": "2026-12-07",
+    "muted": ""
    },
    "unvacancies · engineering": {
     "last_ok": "2026-12-04",
@@ -46,7 +46,7 @@
     "muted": ""
    },
    "UNOPS careers": {
-    "last_ok": "2026-12-06",
+    "last_ok": "2026-12-07",
     "muted": ""
    }
   }
@@ -1916,15 +1916,6 @@
    "status": "open"
   },
   {
-   "title": "Construction Management Senior Associate Engineer",
-   "info": "via UNjobs · construction",
-   "link": "https://unjobs.org/vacancies/1793419279543",
-   "deadline": "2026-11-06",
-   "fit": "Medium",
-   "found": "2026-11-01",
-   "status": "open"
-  },
-  {
    "title": "140 Assistant(e) Wash, Goma, Democratic Republic of Congo",
    "info": "via UNjobs · construction",
    "link": "https://unjobs.org/vacancies/1793422887968",
@@ -1983,15 +1974,6 @@
    "info": "via unvacancies · engineering",
    "link": "https://unvacancies.org/jobs/network-automation-ddi-engineer-associate-infrastructure-engineer-WB-39129",
    "deadline": "2026-11-13",
-   "fit": "High",
-   "found": "2026-10-30",
-   "status": "open"
-  },
-  {
-   "title": "Construction Management Senior Associate Engineer",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/construction-management-senior-associate-engineer-OPS-5003",
-   "deadline": "2026-11-06",
    "fit": "High",
    "found": "2026-10-30",
    "status": "open"
@@ -2303,30 +2285,12 @@
    "status": "open"
   },
   {
-   "title": "Consultant/e international/e, révision de la Stratégie nationale de gestion des infrastructures d'eau potable en milieu rural en Côte d'Ivoire, WASH, Abidjan 8 mois teletravail+deplacements 596540",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/consultant-e-international-e-revision-de-la-strategie-nationale-de-gestion-des-infrastructures-d-eau-F-596540",
-   "deadline": "2026-11-06",
-   "fit": "High",
-   "found": "2026-10-24",
-   "status": "open"
-  },
-  {
    "title": "Consultant Field Engineer READY (two positions)",
    "info": "via unvacancies · engineering",
    "link": "https://unvacancies.org/jobs/consultant-field-engineer-ready-two-positions-OM-23546",
    "deadline": "",
    "fit": "High",
    "found": "2026-10-24",
-   "status": "open"
-  },
-  {
-   "title": "Project Manager, Global Housing Hub",
-   "info": "via unvacancies · UN-Habitat",
-   "link": "https://unvacancies.org/jobs/project-manager-global-housing-hub-t-286598",
-   "deadline": "2026-11-06",
-   "fit": "High",
-   "found": "2026-10-22",
    "status": "open"
   },
   {
