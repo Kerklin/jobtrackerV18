@@ -2,7 +2,7 @@
 
 > ⚠️ **Email not usable: cannot reach Gmail (SMTPServerDisconnected) – see SETUP.md, 'Email problems'**
 
-**209 open jobs** · updated 2026-12-09 · six agents check every 5 minutes · sources working today: 2 of 12 · AI today: 0 of 130 requests
+**211 open jobs** · updated 2026-12-09 · six agents check every 5 minutes · sources working today: 4 of 12 · AI today: 0 of 130 requests
 
 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting. Fit scores, application packs and employer emails are delivered privately to your Gmail and are not shown here.
 
@@ -19,6 +19,7 @@
 | [Field Officer (WASH) - Mindanao (Filipino Nationals Only)](https://reliefweb.int/job/4237882/field-officer-wash-mindanao-filipino-nationals-only) | via ReliefWeb · shelter | 2026-12-10 | 🔴 1 days | 🟢 High |
 | [WASH Engineer - Mindanao (Filipino Nationals Only)](https://reliefweb.int/job/4237881/wash-engineer-mindanao-filipino-nationals-only) | via ReliefWeb · shelter | 2026-12-10 | 🔴 1 days | 🟢 High |
 | [Associate Platform Engineer](https://unvacancies.org/jobs/associate-platform-engineer-WB-39537) | via unvacancies · engineering | 2026-12-11 | 🔴 2 days | 🟢 High |
+| [Sub-National Shelter (NFI Sector ) Co-Coordinator Syria Homs](https://reliefweb.int/job/4241555/sub-national-shelter-nfi-sector-co-coordinator-syria-homs) 🆕 | via ReliefWeb · shelter | 2026-12-14 | 🔴 5 days | 🟢 High |
 | [Senior Project Manager (Implementation)](https://unvacancies.org/jobs/senior-project-manager-implementation-OPS-5463) 🆕 | via unvacancies · UNOPS | 2026-12-14 | 🔴 5 days | 🟢 High |
 | [Shelter and WASH Specialist Lebanon](https://reliefweb.int/job/4239449/shelter-and-wash-specialist-lebanon) | via ReliefWeb · infrastructure | 2026-12-14 | 🔴 5 days | 🟢 High |
 | [Infrastructure Lead](https://reliefweb.int/job/4241430/infrastructure-lead) | via ReliefWeb · infrastructure | 2026-12-15 | 🔴 6 days | 🟢 High |
@@ -138,6 +139,7 @@
 | [Senior Renewable Energy Engineer](https://unvacancies.org/jobs/senior-renewable-energy-engineer-A-289214) | via unvacancies · engineering | 2026-12-12 | 🔴 3 days | 🟡 Medium |
 | [Programme Associate (Engineer) SSA6](https://unvacancies.org/jobs/programme-associate-engineer-ssa6-18025234) | via unvacancies · engineering | 2026-12-13 | 🔴 4 days | 🟡 Medium |
 | [Site Engineer- Limited Duration Contract (LDC)- Area Office Jerusalem- For Internal & External Candidates- Project Funded](https://unvacancies.org/jobs/site-engineer-limited-duration-contract-ldc-area-office-jerusalem-for-internal-external-candidates-p-A-289088) | via unvacancies · engineering | 2026-12-13 | 🔴 4 days | 🟡 Medium |
+| [WASH Sector Sub-National Co-Coordinator Syria Aleppo](https://reliefweb.int/job/4241559/wash-sector-sub-national-co-coordinator-syria-aleppo) 🆕 | via ReliefWeb · shelter | 2026-12-14 | 🔴 5 days | 🟡 Medium |
 | [Cloud Infrastructure and DevOps Engineer – Multi-Hazard Early Warning Platform](https://unvacancies.org/jobs/cloud-infrastructure-and-devops-engineer-multi-hazard-early-warning-platform-21274439) | via unvacancies · engineering | 2026-12-14 | 🔴 5 days | 🟡 Medium |
 | [Consultance – Gestionnaire Technique de Projets d’Abri – Shelter Research Unit (SRU) – Afrique de l’Est (AE)](https://reliefweb.int/job/4240135/consultance-gestionnaire-technique-de-projets-dabri-shelter-research-unit-sru-afrique-de-lest-ae) | via ReliefWeb · construction | 2026-12-15 | 🔴 6 days | 🟡 Medium |
 | [Project Manager - Ukraine](https://reliefweb.int/job/4240143/project-manager-ukraine) | via ReliefWeb · infrastructure | 2026-12-16 | 🔴 7 days | 🟡 Medium |
