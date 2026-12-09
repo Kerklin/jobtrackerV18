@@ -6,8 +6,8 @@
     "muted": ""
    },
    "ReliefWeb · infrastructure": {
-    "last_ok": "2026-12-06",
-    "muted": "2026-12-07T2"
+    "last_ok": "2026-12-09",
+    "muted": ""
    },
    "ReliefWeb · shelter": {
     "last_ok": "2026-11-28",
@@ -30,7 +30,7 @@
     "muted": ""
    },
    "unvacancies · UNOPS": {
-    "last_ok": "2026-12-07",
+    "last_ok": "2026-12-09",
     "muted": ""
    },
    "unvacancies · UN-Habitat": {
@@ -52,6 +52,24 @@
   }
  },
  "jobs": [
+  {
+   "title": "WASH Technical Lead for Ukraine",
+   "info": "via ReliefWeb · infrastructure",
+   "link": "https://reliefweb.int/job/4241749/wash-technical-lead-ukraine",
+   "deadline": "2026-12-31",
+   "fit": "High",
+   "found": "2026-12-09",
+   "status": "open"
+  },
+  {
+   "title": "Site Engineer (Civil)",
+   "info": "via unvacancies · UNOPS",
+   "link": "https://unvacancies.org/jobs/site-engineer-civil-OPS-5340",
+   "deadline": "2026-12-31",
+   "fit": "High",
+   "found": "2026-12-09",
+   "status": "open"
+  },
   {
    "title": "Senior Project Manager",
    "info": "via unvacancies · UNOPS",
@@ -1916,15 +1934,6 @@
    "status": "open"
   },
   {
-   "title": "Biomedical Engineer",
-   "info": "via UNjobs · construction",
-   "link": "https://unjobs.org/vacancies/1793419278992",
-   "deadline": "2026-11-08",
-   "fit": "Medium",
-   "found": "2026-11-01",
-   "status": "open"
-  },
-  {
    "title": "Civil Engineer",
    "info": "via UNjobs · construction",
    "link": "https://unjobs.org/vacancies/1793419279266",
@@ -2091,24 +2100,6 @@
    "info": "via UNjobs · construction",
    "link": "https://unjobs.org/vacancies/1793048987493",
    "deadline": "",
-   "fit": "High",
-   "found": "2026-10-27",
-   "status": "open"
-  },
-  {
-   "title": "CfA 23-10/26 Field Engineer, Solidarity Fund",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/cfa-23-10-26-field-engineer-solidarity-fund-OM-23794",
-   "deadline": "2026-11-08",
-   "fit": "High",
-   "found": "2026-10-27",
-   "status": "open"
-  },
-  {
-   "title": "CfA 22-10/26 Senior Engineer, Solidarity Fund",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/cfa-22-10-26-senior-engineer-solidarity-fund-OM-23791",
-   "deadline": "2026-11-08",
    "fit": "High",
    "found": "2026-10-27",
    "status": "open"
