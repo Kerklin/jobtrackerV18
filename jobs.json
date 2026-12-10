@@ -18,7 +18,7 @@
     "muted": "2026-12-08T0"
    },
    "ReliefWeb · engineer": {
-    "last_ok": "2026-12-05",
+    "last_ok": "2026-12-10",
     "muted": ""
    },
    "ReliefWeb · Bosnia and Herzegovina": {
@@ -42,7 +42,7 @@
     "muted": "2026-12-08T0"
    },
    "UNjobs · construction": {
-    "last_ok": "2026-12-05",
+    "last_ok": "2026-12-10",
     "muted": ""
    },
    "UNOPS careers": {
@@ -52,6 +52,87 @@
   }
  },
  "jobs": [
+  {
+   "title": "Field Engineer - SNFI",
+   "info": "via ReliefWeb · engineer",
+   "link": "https://reliefweb.int/job/4241977/field-engineer-snfi",
+   "deadline": "2026-12-14",
+   "fit": "High",
+   "found": "2026-12-10",
+   "status": "open"
+  },
+  {
+   "title": "Project Manager (Transactional), Kinshasa",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1796918471256",
+   "deadline": "2026-12-15",
+   "fit": "High",
+   "found": "2026-12-10",
+   "status": "open"
+  },
+  {
+   "title": "Infrastructure Project Manager",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1796878890548",
+   "deadline": "",
+   "fit": "High",
+   "found": "2026-12-10",
+   "status": "open"
+  },
+  {
+   "title": "Lead Architect, Home Based",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1796896864166",
+   "deadline": "2026-12-15",
+   "fit": "High",
+   "found": "2026-12-10",
+   "status": "open"
+  },
+  {
+   "title": "WASH ADVISOR (F/M), ADEN",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1796878900455",
+   "deadline": "",
+   "fit": "High",
+   "found": "2026-12-10",
+   "status": "open"
+  },
+  {
+   "title": "Process Engineer, Burnaby, Canada",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1796878856771",
+   "deadline": "",
+   "fit": "High",
+   "found": "2026-12-10",
+   "status": "open"
+  },
+  {
+   "title": "WASH & Infrastructure Assistant, Elobeid, Sudan",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1796706074287",
+   "deadline": "",
+   "fit": "Medium",
+   "found": "2026-12-10",
+   "status": "open"
+  },
+  {
+   "title": "Project Manager (Transactional), Conakry",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1796803263559",
+   "deadline": "2026-12-24",
+   "fit": "High",
+   "found": "2026-12-10",
+   "status": "open"
+  },
+  {
+   "title": "Senior Green Housing Officer, Caribbean, Cuba",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1796792461925",
+   "deadline": "",
+   "fit": "Medium",
+   "found": "2026-12-10",
+   "status": "open"
+  },
   {
    "title": "Shelter and Social Infrastructure Consultant (Field Engineering)",
    "info": "via ReliefWeb · infrastructure",
