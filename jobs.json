@@ -6,7 +6,7 @@
     "muted": ""
    },
    "ReliefWeb · infrastructure": {
-    "last_ok": "2026-12-09",
+    "last_ok": "2026-12-10",
     "muted": ""
    },
    "ReliefWeb · shelter": {
@@ -30,7 +30,7 @@
     "muted": ""
    },
    "unvacancies · UNOPS": {
-    "last_ok": "2026-12-09",
+    "last_ok": "2026-12-10",
     "muted": ""
    },
    "unvacancies · UN-Habitat": {
@@ -52,6 +52,33 @@
   }
  },
  "jobs": [
+  {
+   "title": "Shelter and Social Infrastructure Consultant (Field Engineering)",
+   "info": "via ReliefWeb · infrastructure",
+   "link": "https://reliefweb.int/job/4242063/shelter-and-social-infrastructure-consultant-field-engineering",
+   "deadline": "2026-12-20",
+   "fit": "High",
+   "found": "2026-12-10",
+   "status": "open"
+  },
+  {
+   "title": "Oficial WASI (WASH, Shelter & Infrastructure) - La Guaira",
+   "info": "via ReliefWeb · infrastructure",
+   "link": "https://reliefweb.int/job/4242014/oficial-wasi-wash-shelter-infrastructure-la-guaira",
+   "deadline": "2026-12-20",
+   "fit": "Medium",
+   "found": "2026-12-10",
+   "status": "open"
+  },
+  {
+   "title": "Project Manager (Transactional)",
+   "info": "via unvacancies · UNOPS",
+   "link": "https://unvacancies.org/jobs/project-manager-transactional-OPS-5341",
+   "deadline": "2026-12-24",
+   "fit": "High",
+   "found": "2026-12-10",
+   "status": "open"
+  },
   {
    "title": "WASH Sector Sub-National Co-Coordinator Syria Aleppo",
    "info": "via ReliefWeb · shelter",
@@ -2060,15 +2087,6 @@
    "status": "open"
   },
   {
-   "title": "Senior Project Manager",
-   "info": "via unvacancies · UNOPS",
-   "link": "https://unvacancies.org/jobs/senior-project-manager-OPS-4824",
-   "deadline": "2026-11-09",
-   "fit": "High",
-   "found": "2026-10-28",
-   "status": "open"
-  },
-  {
    "title": "Civil Engineer (Project Management and Construction Supervision)",
    "info": "via unvacancies · engineering",
    "link": "https://unvacancies.org/jobs/civil-engineer-project-management-and-construction-supervision-21273568",
@@ -2181,15 +2199,6 @@
    "info": "via UNjobs · construction",
    "link": "https://unjobs.org/vacancies/1793030444841",
    "deadline": "",
-   "fit": "High",
-   "found": "2026-10-26",
-   "status": "open"
-  },
-  {
-   "title": "Civil Engineer",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/civil-engineer-OPS-4944",
-   "deadline": "2026-11-09",
    "fit": "High",
    "found": "2026-10-26",
    "status": "open"
