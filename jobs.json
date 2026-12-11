@@ -2,7 +2,7 @@
  "meta": {
   "sources": {
    "ReliefWeb · construction": {
-    "last_ok": "2026-12-04",
+    "last_ok": "2026-12-11",
     "muted": ""
    },
    "ReliefWeb · infrastructure": {
@@ -26,7 +26,7 @@
     "muted": "2026-12-08T2"
    },
    "unvacancies · engineering": {
-    "last_ok": "2026-12-04",
+    "last_ok": "2026-12-11",
     "muted": ""
    },
    "unvacancies · UNOPS": {
@@ -52,6 +52,69 @@
   }
  },
  "jobs": [
+  {
+   "title": "Lead Architect",
+   "info": "via unvacancies · engineering",
+   "link": "https://unvacancies.org/jobs/lead-architect-OPS-5495",
+   "deadline": "2026-12-15",
+   "fit": "High",
+   "found": "2026-12-11",
+   "status": "open"
+  },
+  {
+   "title": "National Coordinator for Tracking of Disaster Losses and Damages in Critical Infrastructure sectors",
+   "info": "via unvacancies · engineering",
+   "link": "https://unvacancies.org/jobs/national-coordinator-for-tracking-of-disaster-losses-and-damages-in-critical-infrastructure-sectors-N-290067",
+   "deadline": "2026-12-18",
+   "fit": "High",
+   "found": "2026-12-11",
+   "status": "open"
+  },
+  {
+   "title": "Senior AI Solutions Engineer (Lead Applied AI Officer)",
+   "info": "via unvacancies · engineering",
+   "link": "https://unvacancies.org/jobs/senior-ai-solutions-engineer-lead-applied-ai-officer-WB-39739",
+   "deadline": "2027-01-06",
+   "fit": "High",
+   "found": "2026-12-11",
+   "status": "open"
+  },
+  {
+   "title": "Construction Engineer, TA (364 days)",
+   "info": "via unvacancies · engineering",
+   "link": "https://unvacancies.org/jobs/construction-engineer-no-2-ta-364-days-00139638-cox-s-bazaar-bangladesh-apr-F-597432",
+   "deadline": "2026-12-15",
+   "fit": "High",
+   "found": "2026-12-11",
+   "status": "open"
+  },
+  {
+   "title": "CON 2026 068 | Shelter and Social Infrastructure Consultant (Field Engineering)",
+   "info": "via unvacancies · engineering",
+   "link": "https://unvacancies.org/jobs/con-2026-068-shelter-and-social-infrastructure-consultant-field-engineering-OM-24438",
+   "deadline": "2026-12-20",
+   "fit": "High",
+   "found": "2026-12-11",
+   "status": "open"
+  },
+  {
+   "title": "Telecommunications/ Network Engineer – For internal candidates only",
+   "info": "via unvacancies · engineering",
+   "link": "https://unvacancies.org/jobs/telecommunications-network-engineer-for-internal-candidates-only-A-289491",
+   "deadline": "2026-12-20",
+   "fit": "Medium",
+   "found": "2026-12-11",
+   "status": "open"
+  },
+  {
+   "title": "Cloud Infrastructure Services Team Lead",
+   "info": "via unvacancies · engineering",
+   "link": "https://unvacancies.org/jobs/cloud-infrastructure-services-team-lead-p4-98061617",
+   "deadline": "2026-12-20",
+   "fit": "High",
+   "found": "2026-12-11",
+   "status": "open"
+  },
   {
    "title": "Field Engineer - SNFI",
    "info": "via ReliefWeb · engineer",
@@ -1889,15 +1952,6 @@
    "status": "open"
   },
   {
-   "title": "Field Engineer Consultant, Hyderabad, Pakistan, Education, 14 Months, Office based (With Travel), Nationals Only",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/field-engineer-consultant-hyderabad-pakistan-education-14-months-office-based-with-travel-nationals-F-596783",
-   "deadline": "2026-11-10",
-   "fit": "High",
-   "found": "2026-11-08",
-   "status": "open"
-  },
-  {
    "title": "Mechanical Engineer",
    "info": "via unvacancies · engineering",
    "link": "https://unvacancies.org/jobs/mechanical-engineer-OPS-5058",
@@ -2172,15 +2226,6 @@
    "info": "via unvacancies · engineering",
    "link": "https://unvacancies.org/jobs/civil-engineer-project-management-and-construction-supervision-21273568",
    "deadline": "2026-11-11",
-   "fit": "High",
-   "found": "2026-10-28",
-   "status": "open"
-  },
-  {
-   "title": "Housing Economist",
-   "info": "via unvacancies · UN-Habitat",
-   "link": "https://unvacancies.org/jobs/housing-economist-t-286992",
-   "deadline": "2026-11-10",
    "fit": "High",
    "found": "2026-10-28",
    "status": "open"
