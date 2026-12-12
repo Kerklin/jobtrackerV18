@@ -2,7 +2,7 @@
 
 > ⚠️ **Email not usable: cannot reach Gmail (SMTPServerDisconnected) – see SETUP.md, 'Email problems'**
 
-**216 open jobs** · updated 2026-12-12 · six agents check every 5 minutes · sources working today: 2 of 12 · AI today: 0 of 130 requests
+**222 open jobs** · updated 2026-12-12 · six agents check every 5 minutes · sources working today: 3 of 12 · AI today: 0 of 130 requests
 
 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting. Fit scores, application packs and employer emails are delivered privately to your Gmail and are not shown here.
 
@@ -19,6 +19,7 @@
 | [Infrastructure Lead](https://reliefweb.int/job/4241430/infrastructure-lead) | via ReliefWeb · infrastructure | 2026-12-15 | 🔴 3 days | 🟢 High |
 | [Construction Management Senior Associate Engineer](https://unvacancies.org/jobs/construction-management-senior-associate-engineer-OPS-4972) | via unvacancies · engineering | 2026-12-15 | 🔴 3 days | 🟢 High |
 | [Programme Manager Ukraine](https://reliefweb.int/job/4238714/programme-manager-ukraine) | via ReliefWeb · shelter | 2026-12-15 | 🔴 3 days | 🟢 High |
+| [Construction Management Associate Engineer, Zanzibar, Tanzania](https://unjobs.org/vacancies/1797019267979) 🆕 | via UNjobs · construction | 2026-12-16 | 🔴 4 days | 🟢 High |
 | [Construction Management Associate Engineer](https://unvacancies.org/jobs/construction-management-associate-engineer-OPS-5214) | via unvacancies · engineering | 2026-12-17 | 🔴 5 days | 🟢 High |
 | [WATER AND SANITATION MANAGER - CONSTRUCTION (M/F/D)](https://reliefweb.int/job/4238906/water-and-sanitation-manager-construction-mfd) | via ReliefWeb · infrastructure | 2026-12-17 | 🔴 5 days | 🟢 High |
 | [National Coordinator for Tracking of Disaster Losses and Damages in Critical Infrastructure sectors](https://unvacancies.org/jobs/national-coordinator-for-tracking-of-disaster-losses-and-damages-in-critical-infrastructure-sectors-N-290067) 🆕 | via unvacancies · engineering | 2026-12-18 | 🔴 6 days | 🟢 High |
@@ -36,6 +37,9 @@
 | [Housing Counseling Program Manager](https://reliefweb.int/job/4238191/housing-counseling-program-manager) | via ReliefWeb · shelter | 2027-01-31 | 50 days | 🟢 High |
 | [Applied AI Engineer, Programs](https://reliefweb.int/job/4241253/applied-ai-engineer-programs) | via ReliefWeb · engineer | 2027-02-28 | 78 days | 🟢 High |
 | [WASH and Shelter Programme Development Manager Nigeria Maiduguri](https://reliefweb.int/job/4240924/wash-and-shelter-programme-development-manager-nigeria-maiduguri) | via ReliefWeb · infrastructure | 2027-05-31 | 170 days | 🟢 High |
+| [Senior Manufacturing Quality Engineer Battery Systems, South San Francisco, United States](https://unjobs.org/vacancies/1796840566640) 🆕 | via UNjobs · construction | – | check | 🟢 High |
+| [Roving Technical WASH Officer, Oslo](https://unjobs.org/vacancies/1796965270811) 🆕 | via UNjobs · construction | – | check | 🟢 High |
+| [Senior Shelter Assistant, Homs, Syria](https://unjobs.org/vacancies/1796965945869) 🆕 | via UNjobs · construction | – | check | 🟢 High |
 | [Infrastructure Project Manager](https://unjobs.org/vacancies/1796878890548) 🆕 | via UNjobs · construction | – | check | 🟢 High |
 | [WASH ADVISOR (F/M), ADEN](https://unjobs.org/vacancies/1796878900455) 🆕 | via UNjobs · construction | – | check | 🟢 High |
 | [Process Engineer, Burnaby, Canada](https://unjobs.org/vacancies/1796878856771) 🆕 | via UNjobs · construction | – | check | 🟢 High |
@@ -147,6 +151,8 @@
 | [Telecommunications/ Network Engineer – For internal candidates only](https://unvacancies.org/jobs/telecommunications-network-engineer-for-internal-candidates-only-A-289491) 🆕 | via unvacancies · engineering | 2026-12-20 | 8 days | 🟡 Medium |
 | [Oficial WASI (WASH, Shelter & Infrastructure) - La Guaira](https://reliefweb.int/job/4242014/oficial-wasi-wash-shelter-infrastructure-la-guaira) 🆕 | via ReliefWeb · infrastructure | 2026-12-20 | 8 days | 🟡 Medium |
 | [Social Housing Policy and Strategy Consultant](https://reliefweb.int/job/4239800/social-housing-policy-and-strategy-consultant) | via ReliefWeb · shelter | 2026-12-30 | 18 days | 🟡 Medium |
+| [Assistant Terrain/WASH, Liwa, Chad](https://unjobs.org/vacancies/1796843230045) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |
+| [WASH OFFICER (NATIONAL POSITION), Liwa, Chad](https://unjobs.org/vacancies/1796843269698) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |
 | [WASH & Infrastructure Assistant, Elobeid, Sudan](https://unjobs.org/vacancies/1796706074287) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |
 | [Senior Green Housing Officer, Caribbean, Cuba](https://unjobs.org/vacancies/1796792461925) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |
 | [Programme Associate (Engineer) SSA6, Bishkek](https://unjobs.org/vacancies/1796360528179) | via UNjobs · construction | – | check | 🟡 Medium |

@@ -19,7 +19,7 @@
    },
    "ReliefWeb · engineer": {
     "last_ok": "2026-12-10",
-    "muted": ""
+    "muted": "2026-12-12T2"
    },
    "ReliefWeb · Bosnia and Herzegovina": {
     "last_ok": "2026-12-07",
@@ -42,7 +42,7 @@
     "muted": ""
    },
    "UNjobs · construction": {
-    "last_ok": "2026-12-10",
+    "last_ok": "2026-12-12",
     "muted": ""
    },
    "UNOPS careers": {
@@ -52,6 +52,60 @@
   }
  },
  "jobs": [
+  {
+   "title": "Senior Manufacturing Quality Engineer Battery Systems, South San Francisco, United States",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1796840566640",
+   "deadline": "",
+   "fit": "High",
+   "found": "2026-12-12",
+   "status": "open"
+  },
+  {
+   "title": "Assistant Terrain/WASH, Liwa, Chad",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1796843230045",
+   "deadline": "",
+   "fit": "Medium",
+   "found": "2026-12-12",
+   "status": "open"
+  },
+  {
+   "title": "WASH OFFICER (NATIONAL POSITION), Liwa, Chad",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1796843269698",
+   "deadline": "",
+   "fit": "Medium",
+   "found": "2026-12-12",
+   "status": "open"
+  },
+  {
+   "title": "Construction Management Associate Engineer, Zanzibar, Tanzania",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1797019267979",
+   "deadline": "2026-12-16",
+   "fit": "High",
+   "found": "2026-12-12",
+   "status": "open"
+  },
+  {
+   "title": "Roving Technical WASH Officer, Oslo",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1796965270811",
+   "deadline": "",
+   "fit": "High",
+   "found": "2026-12-12",
+   "status": "open"
+  },
+  {
+   "title": "Senior Shelter Assistant, Homs, Syria",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1796965945869",
+   "deadline": "",
+   "fit": "High",
+   "found": "2026-12-12",
+   "status": "open"
+  },
   {
    "title": "Lead Architect",
    "info": "via unvacancies · engineering",
