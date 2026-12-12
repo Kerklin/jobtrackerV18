@@ -14,8 +14,8 @@
     "muted": ""
    },
    "ReliefWeb · architect": {
-    "last_ok": "2026-12-06",
-    "muted": "2026-12-08T0"
+    "last_ok": "2026-12-12",
+    "muted": ""
    },
    "ReliefWeb · engineer": {
     "last_ok": "2026-12-10",
@@ -38,8 +38,8 @@
     "muted": ""
    },
    "UNjobs · Bosnia and Herzegovina": {
-    "last_ok": "2026-12-06",
-    "muted": "2026-12-08T0"
+    "last_ok": "2026-12-12",
+    "muted": ""
    },
    "UNjobs · construction": {
     "last_ok": "2026-12-10",
@@ -1907,15 +1907,6 @@
    "status": "open"
   },
   {
-   "title": "WASH Coordinator-Roster",
-   "info": "via UNjobs · construction",
-   "link": "https://unjobs.org/vacancies/1794027688250",
-   "deadline": "2026-11-11",
-   "fit": "High",
-   "found": "2026-11-08",
-   "status": "open"
-  },
-  {
    "title": "WASH Officer-Roster",
    "info": "via UNjobs · construction",
    "link": "https://unjobs.org/vacancies/1794027686467",
@@ -2010,15 +2001,6 @@
    "info": "via unvacancies · engineering",
    "link": "https://unvacancies.org/jobs/network-automation-ddi-engineer-associate-infrastructure-engineer-WB-39309",
    "deadline": "2026-11-19",
-   "fit": "High",
-   "found": "2026-11-06",
-   "status": "open"
-  },
-  {
-   "title": "Project Engineer",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/project-engineer-N-287748",
-   "deadline": "2026-11-11",
    "fit": "High",
    "found": "2026-11-06",
    "status": "open"
@@ -2159,15 +2141,6 @@
    "status": "open"
   },
   {
-   "title": "Senior Project Manager",
-   "info": "via unvacancies · UNOPS",
-   "link": "https://unvacancies.org/jobs/senior-project-manager-OPS-4992",
-   "deadline": "2026-11-11",
-   "fit": "High",
-   "found": "2026-11-01",
-   "status": "open"
-  },
-  {
    "title": "Civil Engineer",
    "info": "via unvacancies · engineering",
    "link": "https://unvacancies.org/jobs/civil-engineer-OPS-4953",
@@ -2219,15 +2192,6 @@
    "deadline": "",
    "fit": "High",
    "found": "2026-10-29",
-   "status": "open"
-  },
-  {
-   "title": "Civil Engineer (Project Management and Construction Supervision)",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/civil-engineer-project-management-and-construction-supervision-21273568",
-   "deadline": "2026-11-11",
-   "fit": "High",
-   "found": "2026-10-28",
    "status": "open"
   },
   {
