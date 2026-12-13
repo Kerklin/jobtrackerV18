@@ -6,7 +6,7 @@
     "muted": ""
    },
    "ReliefWeb · infrastructure": {
-    "last_ok": "2026-12-10",
+    "last_ok": "2026-12-13",
     "muted": ""
    },
    "ReliefWeb · shelter": {
@@ -30,7 +30,7 @@
     "muted": ""
    },
    "unvacancies · UNOPS": {
-    "last_ok": "2026-12-10",
+    "last_ok": "2026-12-13",
     "muted": ""
    },
    "unvacancies · UN-Habitat": {
@@ -52,6 +52,69 @@
   }
  },
  "jobs": [
+  {
+   "title": "Cybersecurity and Cloud Infrastructure Specialist",
+   "info": "via ReliefWeb · infrastructure",
+   "link": "https://reliefweb.int/job/4242410/cybersecurity-and-cloud-infrastructure-specialist",
+   "deadline": "2027-03-11",
+   "fit": "High",
+   "found": "2026-12-13",
+   "status": "open"
+  },
+  {
+   "title": "Civil Engineer - Earthquake / Seismic Engineering and Infrastructure",
+   "info": "via ReliefWeb · infrastructure",
+   "link": "https://reliefweb.int/job/4242404/civil-engineer-earthquake-seismic-engineering-and-infrastructure",
+   "deadline": "2026-12-31",
+   "fit": "Medium",
+   "found": "2026-12-13",
+   "status": "open"
+  },
+  {
+   "title": "Facilities Management Assistant",
+   "info": "via ReliefWeb · infrastructure",
+   "link": "https://reliefweb.int/job/4242403/facilities-management-assistant",
+   "deadline": "2026-12-31",
+   "fit": "Medium",
+   "found": "2026-12-13",
+   "status": "open"
+  },
+  {
+   "title": "Civil / Construction Management Engineer",
+   "info": "via ReliefWeb · infrastructure",
+   "link": "https://reliefweb.int/job/4242396/civil-construction-management-engineer",
+   "deadline": "2026-12-31",
+   "fit": "High",
+   "found": "2026-12-13",
+   "status": "open"
+  },
+  {
+   "title": "Oficial WASH Shelter & Infrastructure - Maracaibo",
+   "info": "via ReliefWeb · infrastructure",
+   "link": "https://reliefweb.int/job/4242207/oficial-wash-shelter-infrastructure-maracaibo",
+   "deadline": "2026-12-20",
+   "fit": "Medium",
+   "found": "2026-12-13",
+   "status": "open"
+  },
+  {
+   "title": "Construction Management Associate Engineer",
+   "info": "via unvacancies · UNOPS",
+   "link": "https://unvacancies.org/jobs/construction-management-associate-engineer-OPS-5529",
+   "deadline": "2026-12-16",
+   "fit": "High",
+   "found": "2026-12-13",
+   "status": "open"
+  },
+  {
+   "title": "Project Manager (Transactional)",
+   "info": "via unvacancies · UNOPS",
+   "link": "https://unvacancies.org/jobs/project-manager-transactional-OPS-5500",
+   "deadline": "2026-12-15",
+   "fit": "High",
+   "found": "2026-12-13",
+   "status": "open"
+  },
   {
    "title": "Senior Manufacturing Quality Engineer Battery Systems, South San Francisco, United States",
    "info": "via UNjobs · construction",
