@@ -14,7 +14,7 @@
     "muted": ""
    },
    "ReliefWeb · architect": {
-    "last_ok": "2026-12-12",
+    "last_ok": "2026-12-16",
     "muted": ""
    },
    "ReliefWeb · engineer": {
@@ -38,7 +38,7 @@
     "muted": ""
    },
    "UNjobs · Bosnia and Herzegovina": {
-    "last_ok": "2026-12-12",
+    "last_ok": "2026-12-16",
     "muted": ""
    },
    "UNjobs · construction": {
@@ -52,6 +52,15 @@
   }
  },
  "jobs": [
+  {
+   "title": "Microsoft 365 Information Architect – SharePoint & Content Governance",
+   "info": "via ReliefWeb · architect",
+   "link": "https://reliefweb.int/job/4242707/microsoft-365-information-architect-sharepoint-content-governance",
+   "deadline": "2027-02-28",
+   "fit": "High",
+   "found": "2026-12-16",
+   "status": "open"
+  },
   {
    "title": "ICLA Project Manager North West Syria",
    "info": "via ReliefWeb · shelter",
