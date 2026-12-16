@@ -2,7 +2,7 @@
 
 > ⚠️ **Email not usable: cannot reach Gmail (SMTPServerDisconnected) – see SETUP.md, 'Email problems'**
 
-**218 open jobs** · updated 2026-12-16 · six agents check every 5 minutes · sources working today: 4 of 12 · AI today: 0 of 130 requests
+**220 open jobs** · updated 2026-12-16 · six agents check every 5 minutes · sources working today: 4 of 12 · AI today: 0 of 130 requests
 
 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting. Fit scores, application packs and employer emails are delivered privately to your Gmail and are not shown here.
 
@@ -18,6 +18,7 @@
 | [Cloud Infrastructure Services Team Lead](https://unvacancies.org/jobs/cloud-infrastructure-services-team-lead-p4-98061617) | via unvacancies · engineering | 2026-12-20 | 🔴 4 days | 🟢 High |
 | [Shelter and Social Infrastructure Consultant (Field Engineering)](https://reliefweb.int/job/4242063/shelter-and-social-infrastructure-consultant-field-engineering) | via ReliefWeb · infrastructure | 2026-12-20 | 🔴 4 days | 🟢 High |
 | [Senior Project Manager](https://unvacancies.org/jobs/senior-project-manager-OPS-5357) | via unvacancies · UNOPS | 2026-12-21 | 🔴 5 days | 🟢 High |
+| [FSL Technical Assistant (Infrastructure Rehabilitation)](https://reliefweb.int/job/4242916/fsl-technical-assistant-infrastructure-rehabilitation) 🆕 | via ReliefWeb · shelter | 2026-12-22 | 🔴 6 days | 🟢 High |
 | [Project Manager (Transactional), Conakry](https://unjobs.org/vacancies/1796803263559) | via UNjobs · construction | 2026-12-24 | 8 days | 🟢 High |
 | [Project Manager (Transactional)](https://unvacancies.org/jobs/project-manager-transactional-OPS-5341) | via unvacancies · UNOPS | 2026-12-24 | 8 days | 🟢 High |
 | [Civil / Construction Management Engineer](https://reliefweb.int/job/4242396/civil-construction-management-engineer) | via ReliefWeb · infrastructure | 2026-12-31 | 15 days | 🟢 High |
@@ -27,6 +28,7 @@
 | [ICLA Project Manager North West Syria](https://reliefweb.int/job/4242829/icla-project-manager-north-west-syria) 🆕 | via ReliefWeb · shelter | 2027-01-06 | 21 days | 🟢 High |
 | [Senior AI Solutions Engineer (Lead Applied AI Officer)](https://unvacancies.org/jobs/senior-ai-solutions-engineer-lead-applied-ai-officer-WB-39739) | via unvacancies · engineering | 2027-01-06 | 21 days | 🟢 High |
 | [Project Manager](https://reliefweb.int/job/4240232/project-manager) | via ReliefWeb · infrastructure | 2027-01-10 | 25 days | 🟢 High |
+| [WASH Coordinator (Nationals Only)](https://reliefweb.int/job/4243062/wash-coordinator-nationals-only) 🆕 | via ReliefWeb · shelter | 2027-01-16 | 31 days | 🟢 High |
 | [Housing Counseling Program Manager](https://reliefweb.int/job/4238191/housing-counseling-program-manager) | via ReliefWeb · shelter | 2027-01-31 | 46 days | 🟢 High |
 | [Microsoft 365 Information Architect – SharePoint & Content Governance](https://reliefweb.int/job/4242707/microsoft-365-information-architect-sharepoint-content-governance) 🆕 | via ReliefWeb · architect | 2027-02-28 | 74 days | 🟢 High |
 | [Applied AI Engineer, Programs](https://reliefweb.int/job/4241253/applied-ai-engineer-programs) | via ReliefWeb · engineer | 2027-02-28 | 74 days | 🟢 High |
