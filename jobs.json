@@ -7,7 +7,7 @@
    },
    "ReliefWeb · infrastructure": {
     "last_ok": "2026-12-15",
-    "muted": ""
+    "muted": "2026-12-17T3"
    },
    "ReliefWeb · shelter": {
     "last_ok": "2026-12-17",
@@ -30,7 +30,7 @@
     "muted": ""
    },
    "unvacancies · UNOPS": {
-    "last_ok": "2026-12-15",
+    "last_ok": "2026-12-17",
     "muted": ""
    },
    "unvacancies · UN-Habitat": {
@@ -52,6 +52,15 @@
   }
  },
  "jobs": [
+  {
+   "title": "ICT Specialist – Systems Architect",
+   "info": "via unvacancies · UNOPS",
+   "link": "https://unvacancies.org/jobs/ict-specialist-systems-architect-OPS-5316",
+   "deadline": "2027-01-07",
+   "fit": "High",
+   "found": "2026-12-17",
+   "status": "open"
+  },
   {
    "title": "Wash Engineer - (1) Ar-Raqqa, (2) Aldana, (2) Damascus",
    "info": "via ReliefWeb · engineer",
