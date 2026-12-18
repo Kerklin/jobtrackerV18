@@ -6,8 +6,8 @@
     "muted": ""
    },
    "ReliefWeb · infrastructure": {
-    "last_ok": "2026-12-15",
-    "muted": "2026-12-17T3"
+    "last_ok": "2026-12-18",
+    "muted": ""
    },
    "ReliefWeb · shelter": {
     "last_ok": "2026-12-18",
@@ -30,7 +30,7 @@
     "muted": ""
    },
    "unvacancies · UNOPS": {
-    "last_ok": "2026-12-17",
+    "last_ok": "2026-12-18",
     "muted": ""
    },
    "unvacancies · UN-Habitat": {
@@ -52,6 +52,15 @@
   }
  },
  "jobs": [
+  {
+   "title": "Shelter & Settlements and Infrastructure Advisor",
+   "info": "via ReliefWeb · infrastructure",
+   "link": "https://reliefweb.int/job/4243543/shelter-settlements-and-infrastructure-advisor",
+   "deadline": "2027-01-01",
+   "fit": "High",
+   "found": "2026-12-18",
+   "status": "open"
+  },
   {
    "title": "National and International Call for Tender – Supply of WASH Water Supply Equipment and Materials (8 Lots) – N'Djamena, Chad – Ref. SI/SUD/SHF4172/NICT",
    "info": "via ReliefWeb · shelter",
