@@ -22,8 +22,8 @@
     "muted": ""
    },
    "ReliefWeb · Bosnia and Herzegovina": {
-    "last_ok": "2026-12-13",
-    "muted": "2026-12-17T0"
+    "last_ok": "2026-12-19",
+    "muted": ""
    },
    "unvacancies · engineering": {
     "last_ok": "2026-12-11",
@@ -46,7 +46,7 @@
     "muted": ""
    },
    "UNOPS careers": {
-    "last_ok": "2026-12-17",
+    "last_ok": "2026-12-19",
     "muted": ""
    }
   }
@@ -2051,15 +2051,6 @@
    "status": "open"
   },
   {
-   "title": "Civil Engineer (Quantity Surveying & Cost Estimation)",
-   "info": "via unvacancies · UNOPS",
-   "link": "https://unvacancies.org/jobs/civil-engineer-quantity-surveying-cost-estimation-OPS-5103",
-   "deadline": "2026-11-18",
-   "fit": "Medium",
-   "found": "2026-11-11",
-   "status": "open"
-  },
-  {
    "title": "Senior Director, Infrastructure",
    "info": "via unvacancies · UNOPS",
    "link": "https://unvacancies.org/jobs/senior-director-infrastructure-OPS-5070",
@@ -2186,28 +2177,10 @@
    "status": "open"
   },
   {
-   "title": "Information and Communications Technology (ICT) Officer (Cloud SecOps Engineer) (P)",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/information-and-communications-technology-ict-officer-cloud-secops-engineer-p-OM-23907",
-   "deadline": "2026-11-18",
-   "fit": "High",
-   "found": "2026-11-06",
-   "status": "open"
-  },
-  {
    "title": "Network Automation/DDI Engineer (Associate Infrastructure Engineer)",
    "info": "via unvacancies · engineering",
    "link": "https://unvacancies.org/jobs/network-automation-ddi-engineer-associate-infrastructure-engineer-WB-39309",
    "deadline": "2026-11-19",
-   "fit": "High",
-   "found": "2026-11-06",
-   "status": "open"
-  },
-  {
-   "title": "Engineer – SC8 – Skardu, Gilgit Baltistan",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/engineer-sc8-skardu-gilgit-baltistan-22068878",
-   "deadline": "2026-11-18",
    "fit": "High",
    "found": "2026-11-06",
    "status": "open"
