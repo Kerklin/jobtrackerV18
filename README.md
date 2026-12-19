@@ -2,7 +2,7 @@
 
 > ⚠️ **Email not usable: cannot reach Gmail (SMTPServerDisconnected) – see SETUP.md, 'Email problems'**
 
-**234 open jobs** · updated 2026-12-19 · six agents check every 5 minutes · sources working today: 6 of 12 · AI today: 0 of 130 requests
+**238 open jobs** · updated 2026-12-19 · six agents check every 5 minutes · sources working today: 8 of 12 · AI today: 0 of 130 requests
 
 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting. Fit scores, application packs and employer emails are delivered privately to your Gmail and are not shown here.
 
@@ -36,6 +36,9 @@
 | [Applied AI Engineer, Programs](https://reliefweb.int/job/4241253/applied-ai-engineer-programs) | via ReliefWeb · engineer | 2027-02-28 | 71 days | 🟢 High |
 | [Cybersecurity and Cloud Infrastructure Specialist](https://reliefweb.int/job/4242410/cybersecurity-and-cloud-infrastructure-specialist) | via ReliefWeb · infrastructure | 2027-03-11 | 82 days | 🟢 High |
 | [WASH and Shelter Programme Development Manager Nigeria Maiduguri](https://reliefweb.int/job/4240924/wash-and-shelter-programme-development-manager-nigeria-maiduguri) | via ReliefWeb · infrastructure | 2027-05-31 | 163 days | 🟢 High |
+| [Seconded Technical Assistance Engineer – Ministry of Works and Transport (MoWT), Kampala](https://unjobs.org/vacancies/1797656463987) 🆕 | via UNjobs · construction | – | check | 🟢 High |
+| [Shelter Associate, Aleppo, Syria](https://unjobs.org/vacancies/1797570720157) 🆕 | via UNjobs · construction | – | check | 🟢 High |
+| [EH Infrastructure Officer, Sokoto, Nigeria](https://unjobs.org/vacancies/1797570277461) 🆕 | via UNjobs · construction | – | check | 🟢 High |
 | [Civil / Construction Management Engineer, Port-au- Prince, Haiti](https://unjobs.org/vacancies/1797496717301) 🆕 | via UNjobs · construction | – | check | 🟢 High |
 | [Senior Manufacturing Quality Engineer Battery Systems, South San Francisco, United States](https://unjobs.org/vacancies/1796840566640) | via UNjobs · construction | – | check | 🟢 High |
 | [Roving Technical WASH Officer, Oslo](https://unjobs.org/vacancies/1796965270811) | via UNjobs · construction | – | check | 🟢 High |
@@ -154,6 +157,7 @@
 | [Climate and Housing Specialist](https://unvacancies.org/jobs/climate-and-housing-specialist-t-290437) 🆕 | via unvacancies · UN-Habitat | 2027-01-10 | 22 days | 🟡 Medium |
 | [Site Engineer Assistant](https://reliefweb.int/job/4242468/site-engineer-assistant) | via ReliefWeb · shelter | 2027-01-10 | 22 days | 🟡 Medium |
 | [Physical Infrastructure Program Specialist](https://reliefweb.int/job/4242264/physical-infrastructure-program-specialist) | via ReliefWeb · infrastructure | 2027-01-15 | 27 days | 🟡 Medium |
+| [Associate Shelter Cluster Coordinator, Mogadishu](https://unjobs.org/vacancies/1797570718721) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |
 | [Field Monitoring Engineer, Multiple Duty Stations](https://unjobs.org/vacancies/1797497824566) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |
 | [Facilities Management Assistant, Port Au Prince, Haiti](https://unjobs.org/vacancies/1797496712258) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |
 | [Civil Engineer - Earthquake / Seismic Engineering and Infrastructure, Port Au Prince, Haiti](https://unjobs.org/vacancies/1797496711408) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |
