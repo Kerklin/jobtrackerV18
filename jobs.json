@@ -6,7 +6,7 @@
     "muted": ""
    },
    "ReliefWeb · infrastructure": {
-    "last_ok": "2026-12-19",
+    "last_ok": "2026-12-20",
     "muted": ""
    },
    "ReliefWeb · shelter": {
@@ -30,7 +30,7 @@
     "muted": ""
    },
    "unvacancies · UNOPS": {
-    "last_ok": "2026-12-19",
+    "last_ok": "2026-12-20",
     "muted": ""
    },
    "unvacancies · UN-Habitat": {
@@ -2231,38 +2231,11 @@
    "status": "open"
   },
   {
-   "title": "ICT Senior Analyst – ICT Project Management (Data Architect)",
-   "info": "via unvacancies · UNOPS",
-   "link": "https://unvacancies.org/jobs/ict-senior-analyst-ict-project-management-data-architect-OPS-4950",
-   "deadline": "2026-11-19",
-   "fit": "Medium",
-   "found": "2026-11-07",
-   "status": "open"
-  },
-  {
-   "title": "Project Manager (Infrastructure)",
-   "info": "via unvacancies · UNOPS",
-   "link": "https://unvacancies.org/jobs/project-manager-infrastructure-OPS-5099",
-   "deadline": "2026-11-19",
-   "fit": "High",
-   "found": "2026-11-07",
-   "status": "open"
-  },
-  {
    "title": "Civil Engineer",
    "info": "via unvacancies · engineering",
    "link": "https://unvacancies.org/jobs/civil-engineer-OPS-5117",
    "deadline": "2026-11-25",
    "fit": "Medium",
-   "found": "2026-11-06",
-   "status": "open"
-  },
-  {
-   "title": "Network Automation/DDI Engineer (Associate Infrastructure Engineer)",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/network-automation-ddi-engineer-associate-infrastructure-engineer-WB-39309",
-   "deadline": "2026-11-19",
-   "fit": "High",
    "found": "2026-11-06",
    "status": "open"
   },
