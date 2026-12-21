@@ -14,7 +14,7 @@
     "muted": ""
    },
    "ReliefWeb · architect": {
-    "last_ok": "2026-12-20",
+    "last_ok": "2026-12-21",
     "muted": ""
    },
    "ReliefWeb · engineer": {
@@ -38,7 +38,7 @@
     "muted": ""
    },
    "UNjobs · Bosnia and Herzegovina": {
-    "last_ok": "2026-12-20",
+    "last_ok": "2026-12-21",
     "muted": ""
    },
    "UNjobs · construction": {
@@ -1916,15 +1916,6 @@
    "status": "open"
   },
   {
-   "title": "Oficial Shelter - Caracas (Personal Nacional)",
-   "info": "via ReliefWeb · shelter",
-   "link": "https://reliefweb.int/job/4238032/oficial-shelter-caracas-personal-nacional",
-   "deadline": "2026-11-20",
-   "fit": "Medium",
-   "found": "2026-11-18",
-   "status": "open"
-  },
-  {
    "title": "Field Officer (WASH) - Mindanao (Filipino Nationals Only)",
    "info": "via ReliefWeb · shelter",
    "link": "https://reliefweb.int/job/4237882/field-officer-wash-mindanao-filipino-nationals-only",
@@ -2123,15 +2114,6 @@
    "status": "open"
   },
   {
-   "title": "Senior Facilities Management, Infrastructure & Sustainability Consultant",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/senior-facilities-management-infrastructure-sustainability-consultant-A-288000",
-   "deadline": "2026-11-20",
-   "fit": "Medium",
-   "found": "2026-11-16",
-   "status": "open"
-  },
-  {
    "title": "Senior Director, Infrastructure",
    "info": "via unvacancies · UNOPS",
    "link": "https://unvacancies.org/jobs/senior-director-infrastructure-OPS-5070",
@@ -2218,15 +2200,6 @@
    "link": "https://unjobs.org/vacancies/1794027669443",
    "deadline": "",
    "fit": "Medium",
-   "found": "2026-11-08",
-   "status": "open"
-  },
-  {
-   "title": "Infrastructure Engineering Analyst (Firewall Engineering)",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/infrastructure-engineering-analyst-firewall-engineering-WB-39288",
-   "deadline": "2026-11-20",
-   "fit": "High",
    "found": "2026-11-08",
    "status": "open"
   },
