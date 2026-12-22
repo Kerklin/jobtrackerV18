@@ -10,7 +10,7 @@
     "muted": ""
    },
    "ReliefWeb · shelter": {
-    "last_ok": "2026-12-20",
+    "last_ok": "2026-12-22",
     "muted": ""
    },
    "ReliefWeb · architect": {
@@ -34,7 +34,7 @@
     "muted": ""
    },
    "unvacancies · UN-Habitat": {
-    "last_ok": "2026-12-20",
+    "last_ok": "2026-12-22",
     "muted": ""
    },
    "UNjobs · Bosnia and Herzegovina": {
@@ -52,6 +52,15 @@
   }
  },
  "jobs": [
+  {
+   "title": "Project Manager, UNHCR - Livelihood (Alexandria)",
+   "info": "via ReliefWeb · shelter",
+   "link": "https://reliefweb.int/job/4243741/project-manager-unhcr-livelihood-alexandria",
+   "deadline": "2027-01-04",
+   "fit": "High",
+   "found": "2026-12-22",
+   "status": "open"
+  },
   {
    "title": "National Project Engineer",
    "info": "via unvacancies · engineering",
