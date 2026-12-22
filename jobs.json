@@ -22,7 +22,7 @@
     "muted": ""
    },
    "ReliefWeb · Bosnia and Herzegovina": {
-    "last_ok": "2026-12-21",
+    "last_ok": "2026-12-22",
     "muted": ""
    },
    "unvacancies · engineering": {
@@ -46,12 +46,21 @@
     "muted": ""
    },
    "UNOPS careers": {
-    "last_ok": "2026-12-21",
+    "last_ok": "2026-12-22",
     "muted": ""
    }
   }
  },
  "jobs": [
+  {
+   "title": "VA26P202V01 Project Manager (IP3)",
+   "info": "via ReliefWeb · Bosnia and Herzegovina",
+   "link": "https://reliefweb.int/job/4243657/va26p202v01-project-manager-ip3",
+   "deadline": "2026-12-31",
+   "fit": "High",
+   "found": "2026-12-22",
+   "status": "open"
+  },
   {
    "title": "Project Manager, UNHCR - Livelihood (Alexandria)",
    "info": "via ReliefWeb · shelter",

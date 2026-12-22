@@ -2,7 +2,7 @@
 
 > ⚠️ **Email not usable: cannot reach Gmail (SMTPServerDisconnected) – see SETUP.md, 'Email problems'**
 
-**232 open jobs** · updated 2026-12-22 · six agents check every 5 minutes · sources working today: 3 of 12 · AI today: 0 of 130 requests
+**233 open jobs** · updated 2026-12-22 · six agents check every 5 minutes · sources working today: 5 of 12 · AI today: 0 of 130 requests
 
 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting. Fit scores, application packs and employer emails are delivered privately to your Gmail and are not shown here.
 
@@ -13,6 +13,7 @@
 | [Project Manager (Transactional)](https://unvacancies.org/jobs/project-manager-transactional-OPS-5341) | via unvacancies · UNOPS | 2026-12-24 | 🔴 2 days | 🟢 High |
 | [Wash Engineer - (1) Ar-Raqqa, (2) Aldana, (2) Damascus](https://reliefweb.int/job/4243205/wash-engineer-1-ar-raqqa-2-aldana-2-damascus) | via ReliefWeb · engineer | 2026-12-27 | 🔴 5 days | 🟢 High |
 | [ET Consultant (AI Solutions Engineer)](https://unvacancies.org/jobs/e-t-consultant-ai-solutions-engineer-WB-39805) | via unvacancies · engineering | 2026-12-29 | 🔴 7 days | 🟢 High |
+| [VA26P202V01 Project Manager (IP3)](https://reliefweb.int/job/4243657/va26p202v01-project-manager-ip3) 🆕 | via ReliefWeb · Bosnia and Herzegovina | 2026-12-31 | 9 days | 🟢 High |
 | [Civil / Construction Management Engineer](https://reliefweb.int/job/4242396/civil-construction-management-engineer) | via ReliefWeb · infrastructure | 2026-12-31 | 9 days | 🟢 High |
 | [WASH Technical Lead for Ukraine](https://reliefweb.int/job/4241749/wash-technical-lead-ukraine) | via ReliefWeb · infrastructure | 2026-12-31 | 9 days | 🟢 High |
 | [Site Engineer (Civil)](https://unvacancies.org/jobs/site-engineer-civil-OPS-5340) | via unvacancies · UNOPS | 2026-12-31 | 9 days | 🟢 High |
