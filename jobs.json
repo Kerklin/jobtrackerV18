@@ -3,7 +3,7 @@
   "sources": {
    "ReliefWeb · construction": {
     "last_ok": "2026-12-19",
-    "muted": ""
+    "muted": "2026-12-22T0"
    },
    "ReliefWeb · infrastructure": {
     "last_ok": "2026-12-20",
@@ -26,7 +26,7 @@
     "muted": ""
    },
    "unvacancies · engineering": {
-    "last_ok": "2026-12-19",
+    "last_ok": "2026-12-22",
     "muted": ""
    },
    "unvacancies · UNOPS": {
@@ -52,6 +52,24 @@
   }
  },
  "jobs": [
+  {
+   "title": "National Project Engineer",
+   "info": "via unvacancies · engineering",
+   "link": "https://unvacancies.org/jobs/national-project-engineer-OM-24719",
+   "deadline": "2027-01-04",
+   "fit": "Medium",
+   "found": "2026-12-22",
+   "status": "open"
+  },
+  {
+   "title": "Senior Programme Assistant Engineer (Shelter and Infrastructure)",
+   "info": "via unvacancies · engineering",
+   "link": "https://unvacancies.org/jobs/senior-programme-assistant-engineer-shelter-and-infrastructure-OM-24647",
+   "deadline": "2027-01-04",
+   "fit": "High",
+   "found": "2026-12-22",
+   "status": "open"
+  },
   {
    "title": "Seconded Technical Assistance Engineer – Ministry of Works and Transport (MoWT), Kampala",
    "info": "via UNjobs · construction",
