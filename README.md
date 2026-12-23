@@ -2,7 +2,7 @@
 
 > ⚠️ **Email not usable: cannot reach Gmail (SMTPServerDisconnected) – see SETUP.md, 'Email problems'**
 
-**235 open jobs** · updated 2026-12-23 · six agents check every 5 minutes · sources working today: 3 of 12 · AI today: 0 of 130 requests
+**239 open jobs** · updated 2026-12-23 · six agents check every 5 minutes · sources working today: 5 of 12 · AI today: 0 of 130 requests
 
 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting. Fit scores, application packs and employer emails are delivered privately to your Gmail and are not shown here.
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [Project Manager (Transactional), Conakry](https://unjobs.org/vacancies/1796803263559) | via UNjobs · construction | 2026-12-24 | 🔴 1 days | 🟢 High |
 | [Project Manager (Transactional)](https://unvacancies.org/jobs/project-manager-transactional-OPS-5341) | via unvacancies · UNOPS | 2026-12-24 | 🔴 1 days | 🟢 High |
+| [Quality Assurance/Quality Control Engineer](https://unvacancies.org/jobs/quality-assurance-quality-control-engineer-OPS-5481) 🆕 | via unvacancies · engineering | 2026-12-27 | 🔴 4 days | 🟢 High |
 | [Wash Engineer - (1) Ar-Raqqa, (2) Aldana, (2) Damascus](https://reliefweb.int/job/4243205/wash-engineer-1-ar-raqqa-2-aldana-2-damascus) | via ReliefWeb · engineer | 2026-12-27 | 🔴 4 days | 🟢 High |
 | [ET Consultant (AI Solutions Engineer)](https://unvacancies.org/jobs/e-t-consultant-ai-solutions-engineer-WB-39805) | via unvacancies · engineering | 2026-12-29 | 🔴 6 days | 🟢 High |
 | [VA26P202V01 Project Manager (IP3)](https://reliefweb.int/job/4243657/va26p202v01-project-manager-ip3) 🆕 | via ReliefWeb · Bosnia and Herzegovina | 2026-12-31 | 8 days | 🟢 High |
@@ -18,6 +19,8 @@
 | [Site Engineer (Civil)](https://unvacancies.org/jobs/site-engineer-civil-OPS-5340) | via unvacancies · UNOPS | 2026-12-31 | 8 days | 🟢 High |
 | [Field Monitoring Engineer](https://reliefweb.int/job/4219684/field-monitoring-engineer) | via ReliefWeb · engineer | 2026-12-31 | 8 days | 🟢 High |
 | [Shelter & Settlements and Infrastructure Advisor](https://reliefweb.int/job/4243543/shelter-settlements-and-infrastructure-advisor) | via ReliefWeb · infrastructure | 2027-01-01 | 9 days | 🟢 High |
+| [ET Consultant (AI Engineer)](https://unvacancies.org/jobs/e-t-consultant-ai-engineer-WB-39941) 🆕 | via unvacancies · engineering | 2027-01-04 | 12 days | 🟢 High |
+| [ET Consultant (DevOps Engineer)](https://unvacancies.org/jobs/e-t-consultant-devops-engineer-WB-39914) 🆕 | via unvacancies · engineering | 2027-01-04 | 12 days | 🟢 High |
 | [Project Manager, UNHCR - Livelihood (Alexandria)](https://reliefweb.int/job/4243741/project-manager-unhcr-livelihood-alexandria) 🆕 | via ReliefWeb · shelter | 2027-01-04 | 12 days | 🟢 High |
 | [Senior Programme Assistant Engineer (Shelter and Infrastructure)](https://unvacancies.org/jobs/senior-programme-assistant-engineer-shelter-and-infrastructure-OM-24647) 🆕 | via unvacancies · engineering | 2027-01-04 | 12 days | 🟢 High |
 | [ICLA Project Manager North West Syria](https://reliefweb.int/job/4242829/icla-project-manager-north-west-syria) | via ReliefWeb · shelter | 2027-01-06 | 14 days | 🟢 High |
@@ -34,6 +37,7 @@
 | [Applied AI Engineer, Programs](https://reliefweb.int/job/4241253/applied-ai-engineer-programs) | via ReliefWeb · engineer | 2027-02-28 | 67 days | 🟢 High |
 | [Cybersecurity and Cloud Infrastructure Specialist](https://reliefweb.int/job/4242410/cybersecurity-and-cloud-infrastructure-specialist) | via ReliefWeb · infrastructure | 2027-03-11 | 78 days | 🟢 High |
 | [WASH and Shelter Programme Development Manager Nigeria Maiduguri](https://reliefweb.int/job/4240924/wash-and-shelter-programme-development-manager-nigeria-maiduguri) | via ReliefWeb · infrastructure | 2027-05-31 | 159 days | 🟢 High |
+| [Water Sanitation and Hygiene (WASH) Technical Support Consultant](https://reliefweb.int/job/4243794/water-sanitation-and-hygiene-wash-technical-support-consultant) 🆕 | via ReliefWeb · construction | 2027-12-03 | 345 days | 🟢 High |
 | [Seconded Technical Assistance Engineer – Ministry of Works and Transport (MoWT), Kampala](https://unjobs.org/vacancies/1797656463987) | via UNjobs · construction | – | check | 🟢 High |
 | [Shelter Associate, Aleppo, Syria](https://unjobs.org/vacancies/1797570720157) | via UNjobs · construction | – | check | 🟢 High |
 | [EH Infrastructure Officer, Sokoto, Nigeria](https://unjobs.org/vacancies/1797570277461) | via UNjobs · construction | – | check | 🟢 High |

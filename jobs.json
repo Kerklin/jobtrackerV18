@@ -2,8 +2,8 @@
  "meta": {
   "sources": {
    "ReliefWeb · construction": {
-    "last_ok": "2026-12-19",
-    "muted": "2026-12-22T0"
+    "last_ok": "2026-12-23",
+    "muted": ""
    },
    "ReliefWeb · infrastructure": {
     "last_ok": "2026-12-20",
@@ -26,7 +26,7 @@
     "muted": ""
    },
    "unvacancies · engineering": {
-    "last_ok": "2026-12-22",
+    "last_ok": "2026-12-23",
     "muted": ""
    },
    "unvacancies · UNOPS": {
@@ -52,6 +52,42 @@
   }
  },
  "jobs": [
+  {
+   "title": "Water Sanitation and Hygiene (WASH) Technical Support Consultant",
+   "info": "via ReliefWeb · construction",
+   "link": "https://reliefweb.int/job/4243794/water-sanitation-and-hygiene-wash-technical-support-consultant",
+   "deadline": "2027-12-03",
+   "fit": "High",
+   "found": "2026-12-23",
+   "status": "open"
+  },
+  {
+   "title": "ET Consultant (AI Engineer)",
+   "info": "via unvacancies · engineering",
+   "link": "https://unvacancies.org/jobs/e-t-consultant-ai-engineer-WB-39941",
+   "deadline": "2027-01-04",
+   "fit": "High",
+   "found": "2026-12-23",
+   "status": "open"
+  },
+  {
+   "title": "ET Consultant (DevOps Engineer)",
+   "info": "via unvacancies · engineering",
+   "link": "https://unvacancies.org/jobs/e-t-consultant-devops-engineer-WB-39914",
+   "deadline": "2027-01-04",
+   "fit": "High",
+   "found": "2026-12-23",
+   "status": "open"
+  },
+  {
+   "title": "Quality Assurance/Quality Control Engineer",
+   "info": "via unvacancies · engineering",
+   "link": "https://unvacancies.org/jobs/quality-assurance-quality-control-engineer-OPS-5481",
+   "deadline": "2026-12-27",
+   "fit": "High",
+   "found": "2026-12-23",
+   "status": "open"
+  },
   {
    "title": "Senior Project Manager (Implementation)",
    "info": "via unvacancies · UNOPS",
