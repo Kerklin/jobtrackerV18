@@ -7,7 +7,7 @@
    },
    "ReliefWeb · infrastructure": {
     "last_ok": "2026-12-20",
-    "muted": ""
+    "muted": "2026-12-23T1"
    },
    "ReliefWeb · shelter": {
     "last_ok": "2026-12-23",
@@ -30,7 +30,7 @@
     "muted": ""
    },
    "unvacancies · UNOPS": {
-    "last_ok": "2026-12-20",
+    "last_ok": "2026-12-23",
     "muted": ""
    },
    "unvacancies · UN-Habitat": {
@@ -52,6 +52,24 @@
   }
  },
  "jobs": [
+  {
+   "title": "Senior Project Manager (Implementation)",
+   "info": "via unvacancies · UNOPS",
+   "link": "https://unvacancies.org/jobs/senior-project-manager-implementation-OPS-5617",
+   "deadline": "2027-01-10",
+   "fit": "High",
+   "found": "2026-12-23",
+   "status": "open"
+  },
+  {
+   "title": "Project Manager (Infrastructure)",
+   "info": "via unvacancies · UNOPS",
+   "link": "https://unvacancies.org/jobs/project-manager-infrastructure-OPS-5609",
+   "deadline": "2027-01-10",
+   "fit": "High",
+   "found": "2026-12-23",
+   "status": "open"
+  },
   {
    "title": "Civil Engineer QA / QC / OSH Compliance Officer",
    "info": "via ReliefWeb · shelter",

@@ -2,7 +2,7 @@
 
 > ⚠️ **Email not usable: cannot reach Gmail (SMTPServerDisconnected) – see SETUP.md, 'Email problems'**
 
-**233 open jobs** · updated 2026-12-23 · six agents check every 5 minutes · sources working today: 2 of 12 · AI today: 0 of 130 requests
+**235 open jobs** · updated 2026-12-23 · six agents check every 5 minutes · sources working today: 3 of 12 · AI today: 0 of 130 requests
 
 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting. Fit scores, application packs and employer emails are delivered privately to your Gmail and are not shown here.
 
@@ -23,6 +23,8 @@
 | [ICLA Project Manager North West Syria](https://reliefweb.int/job/4242829/icla-project-manager-north-west-syria) | via ReliefWeb · shelter | 2027-01-06 | 14 days | 🟢 High |
 | [Senior AI Solutions Engineer (Lead Applied AI Officer)](https://unvacancies.org/jobs/senior-ai-solutions-engineer-lead-applied-ai-officer-WB-39739) | via unvacancies · engineering | 2027-01-06 | 14 days | 🟢 High |
 | [ICT Specialist – Systems Architect](https://unvacancies.org/jobs/ict-specialist-systems-architect-OPS-5316) | via unvacancies · UNOPS | 2027-01-07 | 15 days | 🟢 High |
+| [Senior Project Manager (Implementation)](https://unvacancies.org/jobs/senior-project-manager-implementation-OPS-5617) 🆕 | via unvacancies · UNOPS | 2027-01-10 | 18 days | 🟢 High |
+| [Project Manager (Infrastructure)](https://unvacancies.org/jobs/project-manager-infrastructure-OPS-5609) 🆕 | via unvacancies · UNOPS | 2027-01-10 | 18 days | 🟢 High |
 | [Project Manager](https://reliefweb.int/job/4240232/project-manager) | via ReliefWeb · infrastructure | 2027-01-10 | 18 days | 🟢 High |
 | [Project Manager Syria](https://reliefweb.int/job/4242776/project-manager-syria) | via ReliefWeb · construction | 2027-01-13 | 21 days | 🟢 High |
 | [Engineer - Cotabato (Filipino Nationals Only)](https://reliefweb.int/job/4242755/engineer-cotabato-filipino-nationals-only) | via ReliefWeb · engineer | 2027-01-14 | 22 days | 🟢 High |
