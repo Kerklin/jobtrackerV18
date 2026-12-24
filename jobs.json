@@ -11,7 +11,7 @@
    },
    "ReliefWeb · shelter": {
     "last_ok": "2026-12-23",
-    "muted": ""
+    "muted": "2026-12-24T0"
    },
    "ReliefWeb · architect": {
     "last_ok": "2026-12-21",
@@ -34,7 +34,7 @@
     "muted": ""
    },
    "unvacancies · UN-Habitat": {
-    "last_ok": "2026-12-23",
+    "last_ok": "2026-12-24",
     "muted": ""
    },
    "UNjobs · Bosnia and Herzegovina": {
@@ -1619,15 +1619,6 @@
    "status": "open"
   },
   {
-   "title": "Release Train Engineer",
-   "info": "via ReliefWeb · engineer",
-   "link": "https://reliefweb.int/job/4238504/release-train-engineer",
-   "deadline": "2026-11-23",
-   "fit": "High",
-   "found": "2026-11-21",
-   "status": "open"
-  },
-  {
    "title": "Roads Engineer",
    "info": "via ReliefWeb · engineer",
    "link": "https://reliefweb.int/job/4237601/roads-engineer",
@@ -1970,15 +1961,6 @@
    "status": "open"
   },
   {
-   "title": "Construction Management Engineer",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/construction-management-engineer-OPS-5251",
-   "deadline": "2026-11-23",
-   "fit": "High",
-   "found": "2026-11-18",
-   "status": "open"
-  },
-  {
    "title": "Local Individual Contractor (Civil Work Engineer)",
    "info": "via unvacancies · engineering",
    "link": "https://unvacancies.org/jobs/local-individual-contractor-civil-work-engineer-C-288338",
@@ -2255,15 +2237,6 @@
    "deadline": "",
    "fit": "High",
    "found": "2026-11-10",
-   "status": "open"
-  },
-  {
-   "title": "Engineer",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/engineer-N-288009",
-   "deadline": "2026-11-23",
-   "fit": "High",
-   "found": "2026-11-09",
    "status": "open"
   },
   {
