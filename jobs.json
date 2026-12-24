@@ -18,7 +18,7 @@
     "muted": "2026-12-21T3"
    },
    "ReliefWeb · engineer": {
-    "last_ok": "2026-12-19",
+    "last_ok": "2026-12-24",
     "muted": ""
    },
    "ReliefWeb · Bosnia and Herzegovina": {
@@ -42,7 +42,7 @@
     "muted": "2026-12-21T3"
    },
    "UNjobs · construction": {
-    "last_ok": "2026-12-19",
+    "last_ok": "2026-12-24",
     "muted": ""
    },
    "UNOPS careers": {
@@ -52,6 +52,51 @@
   }
  },
  "jobs": [
+  {
+   "title": "Senior IT Security Engineer (Cloud & Infrastructure)",
+   "info": "via ReliefWeb · engineer",
+   "link": "https://reliefweb.int/job/4243798/senior-it-security-engineer-cloud-infrastructure",
+   "deadline": "2027-01-10",
+   "fit": "High",
+   "found": "2026-12-24",
+   "status": "open"
+  },
+  {
+   "title": "Construction Officer, Managua",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1798088548707",
+   "deadline": "",
+   "fit": "Medium",
+   "found": "2026-12-24",
+   "status": "open"
+  },
+  {
+   "title": "Snr Manager, Construction, Engineering & Technical Delivery, Africa - (2 Yr FTC), Addis Ababa",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1798088547078",
+   "deadline": "",
+   "fit": "High",
+   "found": "2026-12-24",
+   "status": "open"
+  },
+  {
+   "title": "Senior / Staff Structural Engineer",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1798088471149",
+   "deadline": "",
+   "fit": "High",
+   "found": "2026-12-24",
+   "status": "open"
+  },
+  {
+   "title": "R&D Test Engineer",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1798088470732",
+   "deadline": "",
+   "fit": "High",
+   "found": "2026-12-24",
+   "status": "open"
+  },
   {
    "title": "Water Sanitation and Hygiene (WASH) Technical Support Consultant",
    "info": "via ReliefWeb · construction",

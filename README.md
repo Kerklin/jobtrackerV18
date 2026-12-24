@@ -2,7 +2,7 @@
 
 > ⚠️ **Email not usable: cannot reach Gmail (SMTPServerDisconnected) – see SETUP.md, 'Email problems'**
 
-**238 open jobs** · updated 2026-12-24 · six agents check every 5 minutes · sources working today: 1 of 12 · AI today: 0 of 130 requests
+**243 open jobs** · updated 2026-12-24 · six agents check every 5 minutes · sources working today: 3 of 12 · AI today: 0 of 130 requests
 
 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting. Fit scores, application packs and employer emails are delivered privately to your Gmail and are not shown here.
 
@@ -26,6 +26,7 @@
 | [ICLA Project Manager North West Syria](https://reliefweb.int/job/4242829/icla-project-manager-north-west-syria) | via ReliefWeb · shelter | 2027-01-06 | 13 days | 🟢 High |
 | [Senior AI Solutions Engineer (Lead Applied AI Officer)](https://unvacancies.org/jobs/senior-ai-solutions-engineer-lead-applied-ai-officer-WB-39739) | via unvacancies · engineering | 2027-01-06 | 13 days | 🟢 High |
 | [ICT Specialist – Systems Architect](https://unvacancies.org/jobs/ict-specialist-systems-architect-OPS-5316) | via unvacancies · UNOPS | 2027-01-07 | 14 days | 🟢 High |
+| [Senior IT Security Engineer (Cloud & Infrastructure)](https://reliefweb.int/job/4243798/senior-it-security-engineer-cloud-infrastructure) 🆕 | via ReliefWeb · engineer | 2027-01-10 | 17 days | 🟢 High |
 | [Senior Project Manager (Implementation)](https://unvacancies.org/jobs/senior-project-manager-implementation-OPS-5617) 🆕 | via unvacancies · UNOPS | 2027-01-10 | 17 days | 🟢 High |
 | [Project Manager (Infrastructure)](https://unvacancies.org/jobs/project-manager-infrastructure-OPS-5609) 🆕 | via unvacancies · UNOPS | 2027-01-10 | 17 days | 🟢 High |
 | [Project Manager](https://reliefweb.int/job/4240232/project-manager) | via ReliefWeb · infrastructure | 2027-01-10 | 17 days | 🟢 High |
@@ -38,6 +39,9 @@
 | [Cybersecurity and Cloud Infrastructure Specialist](https://reliefweb.int/job/4242410/cybersecurity-and-cloud-infrastructure-specialist) | via ReliefWeb · infrastructure | 2027-03-11 | 77 days | 🟢 High |
 | [WASH and Shelter Programme Development Manager Nigeria Maiduguri](https://reliefweb.int/job/4240924/wash-and-shelter-programme-development-manager-nigeria-maiduguri) | via ReliefWeb · infrastructure | 2027-05-31 | 158 days | 🟢 High |
 | [Water Sanitation and Hygiene (WASH) Technical Support Consultant](https://reliefweb.int/job/4243794/water-sanitation-and-hygiene-wash-technical-support-consultant) 🆕 | via ReliefWeb · construction | 2027-12-03 | 344 days | 🟢 High |
+| [Snr Manager, Construction, Engineering & Technical Delivery, Africa - (2 Yr FTC), Addis Ababa](https://unjobs.org/vacancies/1798088547078) 🆕 | via UNjobs · construction | – | check | 🟢 High |
+| [Senior / Staff Structural Engineer](https://unjobs.org/vacancies/1798088471149) 🆕 | via UNjobs · construction | – | check | 🟢 High |
+| [R&D Test Engineer](https://unjobs.org/vacancies/1798088470732) 🆕 | via UNjobs · construction | – | check | 🟢 High |
 | [Seconded Technical Assistance Engineer – Ministry of Works and Transport (MoWT), Kampala](https://unjobs.org/vacancies/1797656463987) | via UNjobs · construction | – | check | 🟢 High |
 | [Shelter Associate, Aleppo, Syria](https://unjobs.org/vacancies/1797570720157) | via UNjobs · construction | – | check | 🟢 High |
 | [EH Infrastructure Officer, Sokoto, Nigeria](https://unjobs.org/vacancies/1797570277461) | via UNjobs · construction | – | check | 🟢 High |
@@ -157,6 +161,7 @@
 | [Climate and Housing Specialist](https://unvacancies.org/jobs/climate-and-housing-specialist-t-290437) | via unvacancies · UN-Habitat | 2027-01-10 | 17 days | 🟡 Medium |
 | [Site Engineer Assistant](https://reliefweb.int/job/4242468/site-engineer-assistant) | via ReliefWeb · shelter | 2027-01-10 | 17 days | 🟡 Medium |
 | [Physical Infrastructure Program Specialist](https://reliefweb.int/job/4242264/physical-infrastructure-program-specialist) | via ReliefWeb · infrastructure | 2027-01-15 | 22 days | 🟡 Medium |
+| [Construction Officer, Managua](https://unjobs.org/vacancies/1798088548707) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |
 | [Associate Shelter Cluster Coordinator, Mogadishu](https://unjobs.org/vacancies/1797570718721) | via UNjobs · construction | – | check | 🟡 Medium |
 | [Field Monitoring Engineer, Multiple Duty Stations](https://unjobs.org/vacancies/1797497824566) | via UNjobs · construction | – | check | 🟡 Medium |
 | [Facilities Management Assistant, Port Au Prince, Haiti](https://unjobs.org/vacancies/1797496712258) | via UNjobs · construction | – | check | 🟡 Medium |
