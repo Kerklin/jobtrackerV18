@@ -2,7 +2,7 @@
  "meta": {
   "sources": {
    "ReliefWeb · construction": {
-    "last_ok": "2026-12-23",
+    "last_ok": "2026-12-25",
     "muted": ""
    },
    "ReliefWeb · infrastructure": {
@@ -26,7 +26,7 @@
     "muted": "2026-12-23T3"
    },
    "unvacancies · engineering": {
-    "last_ok": "2026-12-23",
+    "last_ok": "2026-12-25",
     "muted": ""
    },
    "unvacancies · UNOPS": {
@@ -52,6 +52,15 @@
   }
  },
  "jobs": [
+  {
+   "title": "Construction Officer, FT",
+   "info": "via unvacancies · engineering",
+   "link": "https://unvacancies.org/jobs/construction-officer-no-1-ft-139156-managua-nicaragua-lacr-F-597794",
+   "deadline": "2027-01-06",
+   "fit": "Medium",
+   "found": "2026-12-25",
+   "status": "open"
+  },
   {
    "title": "Senior IT Security Engineer (Cloud & Infrastructure)",
    "info": "via ReliefWeb · engineer",
