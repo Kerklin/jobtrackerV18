@@ -2,7 +2,7 @@
 
 > ⚠️ **Email not usable: cannot reach Gmail (SMTPServerDisconnected) – see SETUP.md, 'Email problems'**
 
-**243 open jobs** · updated 2026-12-25 · six agents check every 5 minutes · sources working today: 6 of 12 · AI today: 0 of 130 requests
+**245 open jobs** · updated 2026-12-25 · six agents check every 5 minutes · sources working today: 7 of 12 · AI today: 0 of 130 requests
 
 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting. Fit scores, application packs and employer emails are delivered privately to your Gmail and are not shown here.
 
@@ -38,6 +38,8 @@
 | [Cybersecurity and Cloud Infrastructure Specialist](https://reliefweb.int/job/4242410/cybersecurity-and-cloud-infrastructure-specialist) | via ReliefWeb · infrastructure | 2027-03-11 | 76 days | 🟢 High |
 | [WASH and Shelter Programme Development Manager Nigeria Maiduguri](https://reliefweb.int/job/4240924/wash-and-shelter-programme-development-manager-nigeria-maiduguri) | via ReliefWeb · infrastructure | 2027-05-31 | 157 days | 🟢 High |
 | [Water Sanitation and Hygiene (WASH) Technical Support Consultant](https://reliefweb.int/job/4243794/water-sanitation-and-hygiene-wash-technical-support-consultant) 🆕 | via ReliefWeb · construction | 2027-12-03 | 343 days | 🟢 High |
+| [Facilities Coordination Officer, Doha](https://unjobs.org/vacancies/1798174877498) 🆕 | via UNjobs · construction | – | check | 🟢 High |
+| [Shelter & Settlements and Infrastructure Advisor](https://unjobs.org/vacancies/1798111600419) 🆕 | via UNjobs · construction | – | check | 🟢 High |
 | [Snr Manager, Construction, Engineering & Technical Delivery, Africa - (2 Yr FTC), Addis Ababa](https://unjobs.org/vacancies/1798088547078) 🆕 | via UNjobs · construction | – | check | 🟢 High |
 | [Senior / Staff Structural Engineer](https://unjobs.org/vacancies/1798088471149) 🆕 | via UNjobs · construction | – | check | 🟢 High |
 | [R&D Test Engineer](https://unjobs.org/vacancies/1798088470732) 🆕 | via UNjobs · construction | – | check | 🟢 High |
