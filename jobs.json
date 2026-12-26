@@ -6,7 +6,7 @@
     "muted": ""
    },
    "ReliefWeb · infrastructure": {
-    "last_ok": "2026-12-25",
+    "last_ok": "2026-12-26",
     "muted": ""
    },
    "ReliefWeb · shelter": {
@@ -30,7 +30,7 @@
     "muted": ""
    },
    "unvacancies · UNOPS": {
-    "last_ok": "2026-12-25",
+    "last_ok": "2026-12-26",
     "muted": ""
    },
    "unvacancies · UN-Habitat": {
@@ -1583,15 +1583,6 @@
    "status": "open"
   },
   {
-   "title": "Construction Management Associate Engineer, Gaza, occupied Palestinian territory",
-   "info": "via UNjobs · construction",
-   "link": "https://unjobs.org/vacancies/1795161687376",
-   "deadline": "2026-11-25",
-   "fit": "Medium",
-   "found": "2026-11-24",
-   "status": "open"
-  },
-  {
    "title": "Construction Management Engineer, Tshikapa, Democratic Republic Of Congo",
    "info": "via UNjobs · construction",
    "link": "https://unjobs.org/vacancies/1795161687773",
@@ -1880,24 +1871,6 @@
    "status": "open"
   },
   {
-   "title": "Construction Management Engineer",
-   "info": "via unvacancies · UNOPS",
-   "link": "https://unvacancies.org/jobs/construction-management-engineer-OPS-5275",
-   "deadline": "2026-11-25",
-   "fit": "High",
-   "found": "2026-11-20",
-   "status": "open"
-  },
-  {
-   "title": "Construction Management Associate Engineer-Retainer",
-   "info": "via unvacancies · UNOPS",
-   "link": "https://unvacancies.org/jobs/construction-management-associate-engineer-OPS-5084",
-   "deadline": "2026-11-25",
-   "fit": "High",
-   "found": "2026-11-20",
-   "status": "open"
-  },
-  {
    "title": "WASH & Shelter Project Manager - Deir ez-Zor",
    "info": "via ReliefWeb · shelter",
    "link": "https://reliefweb.int/job/4239114/wash-shelter-project-manager-deir-ez-zor",
@@ -1911,15 +1884,6 @@
    "info": "via ReliefWeb · shelter",
    "link": "https://reliefweb.int/job/4239070/project-manager-atlas-sudan",
    "deadline": "2026-12-10",
-   "fit": "High",
-   "found": "2026-11-19",
-   "status": "open"
-  },
-  {
-   "title": "Consultancy Services for the Technical Supervision of the Construction of 15 Blocks (60 Units) of VIP Latrines in Schools in West Pokot County",
-   "info": "via ReliefWeb · shelter",
-   "link": "https://reliefweb.int/job/4238728/consultancy-services-technical-supervision-construction-15-blocks-60-units-vip-latrines-schools-west-pokot-county",
-   "deadline": "2026-11-25",
    "fit": "High",
    "found": "2026-11-19",
    "status": "open"
@@ -1997,15 +1961,6 @@
    "status": "open"
   },
   {
-   "title": "Senior Director, Infrastructure",
-   "info": "via ReliefWeb · infrastructure",
-   "link": "https://reliefweb.int/job/4238587/senior-director-infrastructure",
-   "deadline": "2026-11-25",
-   "fit": "High",
-   "found": "2026-11-19",
-   "status": "open"
-  },
-  {
    "title": "ET Consultant (Associate Solutions Engineer)",
    "info": "via unvacancies · engineering",
    "link": "https://unvacancies.org/jobs/e-t-consultant-associate-solutions-engineer-WB-39327",
@@ -2020,24 +1975,6 @@
    "link": "https://unvacancies.org/jobs/civil-engineer-OPS-5183",
    "deadline": "2026-12-02",
    "fit": "High",
-   "found": "2026-11-18",
-   "status": "open"
-  },
-  {
-   "title": "Local Individual Contractor (Civil Work Engineer)",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/local-individual-contractor-civil-work-engineer-C-288338",
-   "deadline": "2026-11-25",
-   "fit": "Medium",
-   "found": "2026-11-18",
-   "status": "open"
-  },
-  {
-   "title": "Local Individual Contractor (Civil Work Engineer)",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/local-individual-contractor-civil-work-engineer-C-288484",
-   "deadline": "2026-11-25",
-   "fit": "Medium",
    "found": "2026-11-18",
    "status": "open"
   },
@@ -2240,33 +2177,6 @@
    "status": "open"
   },
   {
-   "title": "Senior Investment Officer, Infrastructure, the Caribbean Region",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/senior-investment-officer-infrastructure-the-caribbean-region-WB-39419",
-   "deadline": "2026-11-25",
-   "fit": "High",
-   "found": "2026-11-16",
-   "status": "open"
-  },
-  {
-   "title": "Operating Engineer, Plant Operations",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/operating-engineer-plant-operations-WB-39324",
-   "deadline": "2026-11-25",
-   "fit": "High",
-   "found": "2026-11-16",
-   "status": "open"
-  },
-  {
-   "title": "Senior Director, Infrastructure",
-   "info": "via unvacancies · UNOPS",
-   "link": "https://unvacancies.org/jobs/senior-director-infrastructure-OPS-5070",
-   "deadline": "2026-11-25",
-   "fit": "High",
-   "found": "2026-11-11",
-   "status": "open"
-  },
-  {
    "title": "ENGINEER, Port-au-Prince",
    "info": "via UNjobs · construction",
    "link": "https://unjobs.org/vacancies/1794247249726",
@@ -2318,15 +2228,6 @@
    "deadline": "",
    "fit": "Medium",
    "found": "2026-11-08",
-   "status": "open"
-  },
-  {
-   "title": "Civil Engineer",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/civil-engineer-OPS-5117",
-   "deadline": "2026-11-25",
-   "fit": "Medium",
-   "found": "2026-11-06",
    "status": "open"
   },
   {
