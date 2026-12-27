@@ -23,7 +23,7 @@
    },
    "ReliefWeb · Bosnia and Herzegovina": {
     "last_ok": "2026-12-22",
-    "muted": "2026-12-26T3"
+    "muted": "2026-12-27T0"
    },
    "unvacancies · engineering": {
     "last_ok": "2026-12-26",
@@ -46,7 +46,7 @@
     "muted": ""
    },
    "UNOPS careers": {
-    "last_ok": "2026-12-26",
+    "last_ok": "2026-12-27",
     "muted": ""
    }
   }
@@ -1655,15 +1655,6 @@
    "status": "open"
   },
   {
-   "title": "Independent Infrastructure and Service Delivery Specialist Consultancy Services",
-   "info": "via ReliefWeb · shelter",
-   "link": "https://reliefweb.int/job/4239687/independent-infrastructure-and-service-delivery-specialist-consultancy-services",
-   "deadline": "2026-11-26",
-   "fit": "High",
-   "found": "2026-11-25",
-   "status": "open"
-  },
-  {
    "title": "Staff Mechanical Engineer, Factory Engineering, San Francisco, United States",
    "info": "via UNjobs · construction",
    "link": "https://unjobs.org/vacancies/1795496472813",
@@ -1817,15 +1808,6 @@
    "status": "open"
   },
   {
-   "title": "Civil Engineer",
-   "info": "via unvacancies · UNOPS",
-   "link": "https://unvacancies.org/jobs/civil-engineer-OPS-5300",
-   "deadline": "2026-11-26",
-   "fit": "High",
-   "found": "2026-11-22",
-   "status": "open"
-  },
-  {
    "title": "Roads Engineer",
    "info": "via ReliefWeb · engineer",
    "link": "https://reliefweb.int/job/4237601/roads-engineer",
@@ -1956,15 +1938,6 @@
    "info": "via ReliefWeb · shelter",
    "link": "https://reliefweb.int/job/4239122/wash-shelter-project-officer-al-mayadin-al-bukamal",
    "deadline": "2026-11-27",
-   "fit": "High",
-   "found": "2026-11-20",
-   "status": "open"
-  },
-  {
-   "title": "Regional Housing Ecosystem & Partnership Associate Director",
-   "info": "via ReliefWeb · infrastructure",
-   "link": "https://reliefweb.int/job/4239148/regional-housing-ecosystem-partnership-associate-director",
-   "deadline": "2026-11-26",
    "fit": "High",
    "found": "2026-11-20",
    "status": "open"
@@ -2290,24 +2263,6 @@
    "link": "https://unjobs.org/vacancies/1794822117565",
    "deadline": "",
    "fit": "High",
-   "found": "2026-11-16",
-   "status": "open"
-  },
-  {
-   "title": "ET Consultant – Coastal Infrastructure Engineer",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/e-t-consultant-coastal-infrastructure-engineer-WB-39137",
-   "deadline": "2026-11-26",
-   "fit": "High",
-   "found": "2026-11-16",
-   "status": "open"
-  },
-  {
-   "title": "(Associate) Investment Officer, Infrastructure",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/associate-investment-officer-infrastructure-guatemala-WB-39436",
-   "deadline": "2026-11-26",
-   "fit": "Medium",
    "found": "2026-11-16",
    "status": "open"
   },
