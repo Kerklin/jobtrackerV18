@@ -2,7 +2,7 @@
 
 > ⚠️ **Email not usable: cannot reach Gmail (SMTPServerDisconnected) – see SETUP.md, 'Email problems'**
 
-**258 open jobs** · updated 2026-12-28 · six agents check every 5 minutes · sources working today: 4 of 12 · AI today: 0 of 130 requests
+**259 open jobs** · updated 2026-12-28 · six agents check every 5 minutes · sources working today: 6 of 12 · AI today: 0 of 130 requests
 
 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting. Fit scores, application packs and employer emails are delivered privately to your Gmail and are not shown here.
 
@@ -169,6 +169,7 @@
 | [Climate and Housing Specialist](https://unvacancies.org/jobs/climate-and-housing-specialist-t-290437) | via unvacancies · UN-Habitat | 2027-01-10 | 13 days | 🟡 Medium |
 | [Site Engineer Assistant](https://reliefweb.int/job/4242468/site-engineer-assistant) | via ReliefWeb · shelter | 2027-01-10 | 13 days | 🟡 Medium |
 | [Physical Infrastructure Program Specialist](https://reliefweb.int/job/4242264/physical-infrastructure-program-specialist) | via ReliefWeb · infrastructure | 2027-01-15 | 18 days | 🟡 Medium |
+| [Client Service Officer – Sewing and Garment Construction](https://reliefweb.int/job/4244441/client-service-officer-sewing-and-garment-construction) 🆕 | via ReliefWeb · construction | 2027-01-25 | 28 days | 🟡 Medium |
 | [Project Manager, Interconnection Projects & Grid Infrastructure Delivery (Senior or Staff), Home Based](https://unjobs.org/vacancies/1798280556053) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |
 | [Construction Officer, Managua](https://unjobs.org/vacancies/1798088548707) | via UNjobs · construction | – | check | 🟡 Medium |
 | [Associate Shelter Cluster Coordinator, Mogadishu](https://unjobs.org/vacancies/1797570718721) | via UNjobs · construction | – | check | 🟡 Medium |

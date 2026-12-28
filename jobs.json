@@ -2,7 +2,7 @@
  "meta": {
   "sources": {
    "ReliefWeb · construction": {
-    "last_ok": "2026-12-26",
+    "last_ok": "2026-12-28",
     "muted": ""
    },
    "ReliefWeb · infrastructure": {
@@ -26,7 +26,7 @@
     "muted": ""
    },
    "unvacancies · engineering": {
-    "last_ok": "2026-12-26",
+    "last_ok": "2026-12-28",
     "muted": ""
    },
    "unvacancies · UNOPS": {
@@ -52,6 +52,15 @@
   }
  },
  "jobs": [
+  {
+   "title": "Client Service Officer – Sewing and Garment Construction",
+   "info": "via ReliefWeb · construction",
+   "link": "https://reliefweb.int/job/4244441/client-service-officer-sewing-and-garment-construction",
+   "deadline": "2027-01-25",
+   "fit": "Medium",
+   "found": "2026-12-28",
+   "status": "open"
+  },
   {
    "title": "Senior/Staff Project Manager, San Jose",
    "info": "via UNjobs · construction",
