@@ -10,7 +10,7 @@
     "muted": ""
    },
    "ReliefWeb · shelter": {
-    "last_ok": "2026-12-28",
+    "last_ok": "2026-12-29",
     "muted": ""
    },
    "ReliefWeb · architect": {
@@ -34,7 +34,7 @@
     "muted": ""
    },
    "unvacancies · UN-Habitat": {
-    "last_ok": "2026-12-28",
+    "last_ok": "2026-12-29",
     "muted": ""
    },
    "UNjobs · Bosnia and Herzegovina": {
@@ -52,6 +52,24 @@
   }
  },
  "jobs": [
+  {
+   "title": "Housing Specialist",
+   "info": "via ReliefWeb · shelter",
+   "link": "https://reliefweb.int/job/4244615/housing-specialist",
+   "deadline": "2027-02-28",
+   "fit": "Medium",
+   "found": "2026-12-29",
+   "status": "open"
+  },
+  {
+   "title": "Senior Housing Rights and Community Expert",
+   "info": "via unvacancies · UN-Habitat",
+   "link": "https://unvacancies.org/jobs/senior-housing-rights-and-community-expert-t-290816",
+   "deadline": "2027-01-06",
+   "fit": "High",
+   "found": "2026-12-29",
+   "status": "open"
+  },
   {
    "title": "Client Service Officer – Sewing and Garment Construction",
    "info": "via ReliefWeb · construction",
