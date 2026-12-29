@@ -2,7 +2,7 @@
 
 > ⚠️ **Email not usable: cannot reach Gmail (SMTPServerDisconnected) – see SETUP.md, 'Email problems'**
 
-**263 open jobs** · updated 2026-12-29 · six agents check every 5 minutes · sources working today: 4 of 12 · AI today: 0 of 130 requests
+**264 open jobs** · updated 2026-12-29 · six agents check every 5 minutes · sources working today: 6 of 12 · AI today: 0 of 130 requests
 
 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting. Fit scores, application packs and employer emails are delivered privately to your Gmail and are not shown here.
 
@@ -37,6 +37,7 @@
 | [Cybersecurity and Cloud Infrastructure Specialist](https://reliefweb.int/job/4242410/cybersecurity-and-cloud-infrastructure-specialist) | via ReliefWeb · infrastructure | 2027-03-11 | 72 days | 🟢 High |
 | [WASH and Shelter Programme Development Manager Nigeria Maiduguri](https://reliefweb.int/job/4240924/wash-and-shelter-programme-development-manager-nigeria-maiduguri) | via ReliefWeb · infrastructure | 2027-05-31 | 153 days | 🟢 High |
 | [Water Sanitation and Hygiene (WASH) Technical Support Consultant](https://reliefweb.int/job/4243794/water-sanitation-and-hygiene-wash-technical-support-consultant) | via ReliefWeb · construction | 2027-12-03 | 339 days | 🟢 High |
+| [Project Manager (IP3), Sarajevo](https://unjobs.org/vacancies/1797849486258) 🆕 | via UNjobs · Bosnia and Herzegovina | – | check | 🟢 High |
 | [Consultant national WASH chargé de la coordination technique et du suivi de la mise en œuvre du projet "Water for Guinea, Phase 3" a Boffa, CSD, Conakry](https://unjobs.org/vacancies/1798477245376) 🆕 | via UNjobs · construction | – | check | 🟢 High |
 | [Infrastructure Project Manager, Australia](https://unjobs.org/vacancies/1798434190589) 🆕 | via UNjobs · construction | – | check | 🟢 High |
 | [Senior/Staff Project Manager, San Jose](https://unjobs.org/vacancies/1798280561429) | via UNjobs · construction | – | check | 🟢 High |
