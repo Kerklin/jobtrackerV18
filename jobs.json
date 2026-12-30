@@ -18,7 +18,7 @@
     "muted": ""
    },
    "ReliefWeb · engineer": {
-    "last_ok": "2026-12-29",
+    "last_ok": "2026-12-30",
     "muted": ""
    },
    "ReliefWeb · Bosnia and Herzegovina": {
@@ -42,7 +42,7 @@
     "muted": ""
    },
    "UNjobs · construction": {
-    "last_ok": "2026-12-29",
+    "last_ok": "2026-12-30",
     "muted": ""
    },
    "UNOPS careers": {
@@ -52,6 +52,15 @@
   }
  },
  "jobs": [
+  {
+   "title": "Civil Engineer, Jacmel, Haiti",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1798581670253",
+   "deadline": "2027-01-03",
+   "fit": "High",
+   "found": "2026-12-30",
+   "status": "open"
+  },
   {
    "title": "Project Manager (IP3), Sarajevo",
    "info": "via UNjobs · Bosnia and Herzegovina",
@@ -1574,51 +1583,6 @@
    "status": "open"
   },
   {
-   "title": "Civil Engineer",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/civil-engineer-OPS-5314",
-   "deadline": "2026-11-29",
-   "fit": "Medium",
-   "found": "2026-11-26",
-   "status": "open"
-  },
-  {
-   "title": "Mechanical Engineer",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/mechanical-engineer-OPS-5282",
-   "deadline": "2026-11-29",
-   "fit": "Medium",
-   "found": "2026-11-26",
-   "status": "open"
-  },
-  {
-   "title": "Civil Engineer",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/civil-engineer-OPS-5277",
-   "deadline": "2026-11-29",
-   "fit": "Medium",
-   "found": "2026-11-26",
-   "status": "open"
-  },
-  {
-   "title": "Biomedical Engineer",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/biomedical-engineer-OPS-5285",
-   "deadline": "2026-11-29",
-   "fit": "Medium",
-   "found": "2026-11-26",
-   "status": "open"
-  },
-  {
-   "title": "Architectural Engineer",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/architectural-engineer-OPS-5279",
-   "deadline": "2026-11-29",
-   "fit": "Medium",
-   "found": "2026-11-26",
-   "status": "open"
-  },
-  {
    "title": "Senior Project Manager (Infrastructure)",
    "info": "via unvacancies · engineering",
    "link": "https://unvacancies.org/jobs/senior-project-manager-infrastructure-OPS-5248",
@@ -1808,15 +1772,6 @@
    "status": "open"
   },
   {
-   "title": "Lead Engineer (Electrical)",
-   "info": "via unvacancies · UNOPS",
-   "link": "https://unvacancies.org/jobs/lead-engineer-electrical-OPS-5276",
-   "deadline": "2026-11-29",
-   "fit": "High",
-   "found": "2026-11-23",
-   "status": "open"
-  },
-  {
    "title": "Construction Management Lead Engineer",
    "info": "via unvacancies · UNOPS",
    "link": "https://unvacancies.org/jobs/construction-management-lead-engineer-OPS-5033",
@@ -1830,15 +1785,6 @@
    "info": "via unvacancies · engineering",
    "link": "https://unvacancies.org/jobs/rise-digital-infrastructure-consultant-nationals-only-12-months-nairobi-office-based-travel-F-597114",
    "deadline": "2026-12-03",
-   "fit": "High",
-   "found": "2026-11-22",
-   "status": "open"
-  },
-  {
-   "title": "Trade ETL Engineer",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/trade-etl-engineer-A-288739",
-   "deadline": "2026-11-29",
    "fit": "High",
    "found": "2026-11-22",
    "status": "open"
@@ -1859,15 +1805,6 @@
    "deadline": "2026-12-04",
    "fit": "High",
    "found": "2026-11-22",
-   "status": "open"
-  },
-  {
-   "title": "Roads Engineer",
-   "info": "via ReliefWeb · engineer",
-   "link": "https://reliefweb.int/job/4237601/roads-engineer",
-   "deadline": "2026-11-29",
-   "fit": "High",
-   "found": "2026-11-21",
    "status": "open"
   },
   {
@@ -1961,15 +1898,6 @@
    "status": "open"
   },
   {
-   "title": "Oficial WASH Shelter & Infrastructure - Maracaibo",
-   "info": "via ReliefWeb · shelter",
-   "link": "https://reliefweb.int/job/4239329/oficial-wash-shelter-infrastructure-maracaibo",
-   "deadline": "2026-11-29",
-   "fit": "Medium",
-   "found": "2026-11-21",
-   "status": "open"
-  },
-  {
    "title": "Project Manager ATLAS - Sudan",
    "info": "via ReliefWeb · shelter",
    "link": "https://reliefweb.int/job/4239070/project-manager-atlas-sudan",
@@ -2010,15 +1938,6 @@
    "info": "via ReliefWeb · infrastructure",
    "link": "https://reliefweb.int/job/4238906/water-and-sanitation-manager-construction-mfd",
    "deadline": "2026-12-17",
-   "fit": "High",
-   "found": "2026-11-19",
-   "status": "open"
-  },
-  {
-   "title": "Senior Project Manager (Infrastructure)",
-   "info": "via unvacancies · UNOPS",
-   "link": "https://unvacancies.org/jobs/senior-project-manager-infrastructure-OPS-4959",
-   "deadline": "2026-11-29",
    "fit": "High",
    "found": "2026-11-19",
    "status": "open"
@@ -2065,15 +1984,6 @@
    "link": "https://reliefweb.int/job/4238191/housing-counseling-program-manager",
    "deadline": "2027-01-31",
    "fit": "High",
-   "found": "2026-11-18",
-   "status": "open"
-  },
-  {
-   "title": "Consortium Project Manager Colombia Bogota",
-   "info": "via ReliefWeb · shelter",
-   "link": "https://reliefweb.int/job/4238139/consortium-project-manager-colombia-bogota",
-   "deadline": "2026-11-29",
-   "fit": "Medium",
    "found": "2026-11-18",
    "status": "open"
   },
