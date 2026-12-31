@@ -2,7 +2,7 @@
 
 > ⚠️ **Email not usable: cannot reach Gmail (SMTPServerDisconnected) – see SETUP.md, 'Email problems'**
 
-**278 open jobs** · updated 2026-12-31 · six agents check every 5 minutes · sources working today: 2 of 12 · AI today: 0 of 130 requests
+**279 open jobs** · updated 2026-12-31 · six agents check every 5 minutes · sources working today: 2 of 12 · AI today: 0 of 130 requests
 
 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting. Fit scores, application packs and employer emails are delivered privately to your Gmail and are not shown here.
 
@@ -186,6 +186,7 @@
 | [Physical Infrastructure Program Specialist](https://reliefweb.int/job/4242264/physical-infrastructure-program-specialist) | via ReliefWeb · infrastructure | 2027-01-15 | 15 days | 🟡 Medium |
 | [Client Service Officer – Sewing and Garment Construction](https://reliefweb.int/job/4244441/client-service-officer-sewing-and-garment-construction) | via ReliefWeb · construction | 2027-01-25 | 25 days | 🟡 Medium |
 | [Housing Specialist](https://reliefweb.int/job/4244615/housing-specialist) 🆕 | via ReliefWeb · shelter | 2027-02-28 | 59 days | 🟡 Medium |
+| [Shelter Operations Consultant, Aleppo, Syria](https://unjobs.org/vacancies/1798718440325) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |
 | [Senior Renewable Energy Engineer, Amman](https://unjobs.org/vacancies/1798696850632) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |
 | [Shelter Officer, Gaza](https://unjobs.org/vacancies/1798650043014) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |
 | [WASH, social media and Digital Media Associate, Djibouti](https://unjobs.org/vacancies/1798624889383) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |

@@ -19,7 +19,7 @@
    },
    "ReliefWeb · engineer": {
     "last_ok": "2026-12-31",
-    "muted": "2026-12-31T1"
+    "muted": ""
    },
    "ReliefWeb · Bosnia and Herzegovina": {
     "last_ok": "2026-12-30",
@@ -52,6 +52,15 @@
   }
  },
  "jobs": [
+  {
+   "title": "Shelter Operations Consultant, Aleppo, Syria",
+   "info": "via UNjobs · construction",
+   "link": "https://unjobs.org/vacancies/1798718440325",
+   "deadline": "",
+   "fit": "Medium",
+   "found": "2026-12-31",
+   "status": "open"
+  },
   {
    "title": "Senior Renewable Energy Engineer, Amman",
    "info": "via UNjobs · construction",
