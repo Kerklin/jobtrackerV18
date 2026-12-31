@@ -2,7 +2,7 @@
 
 > ⚠️ **Email not usable: cannot reach Gmail (SMTPServerDisconnected) – see SETUP.md, 'Email problems'**
 
-**274 open jobs** · updated 2026-12-31 · six agents check every 5 minutes · sources working today: 2 of 12 · AI today: 0 of 130 requests
+**278 open jobs** · updated 2026-12-31 · six agents check every 5 minutes · sources working today: 2 of 12 · AI today: 0 of 130 requests
 
 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting. Fit scores, application packs and employer emails are delivered privately to your Gmail and are not shown here.
 
@@ -40,6 +40,9 @@
 | [Senior Wash Infrastructure Engineer](https://reliefweb.int/job/4244831/senior-wash-infrastructure-engineer) 🆕 | via ReliefWeb · engineer | 2027-03-31 | 90 days | 🟢 High |
 | [WASH and Shelter Programme Development Manager Nigeria Maiduguri](https://reliefweb.int/job/4240924/wash-and-shelter-programme-development-manager-nigeria-maiduguri) | via ReliefWeb · infrastructure | 2027-05-31 | 151 days | 🟢 High |
 | [Water Sanitation and Hygiene (WASH) Technical Support Consultant](https://reliefweb.int/job/4243794/water-sanitation-and-hygiene-wash-technical-support-consultant) | via ReliefWeb · construction | 2027-12-03 | 337 days | 🟢 High |
+| [Education Construction Consultant, Port Vila, Vanuatu](https://unjobs.org/vacancies/1798693430652) 🆕 | via UNjobs · construction | – | check | 🟢 High |
+| [Project Manager / Team Leader, Juba](https://unjobs.org/vacancies/1798693323662) 🆕 | via UNjobs · construction | – | check | 🟢 High |
+| [Senior Wash Infrastructure Engineer, Juba](https://unjobs.org/vacancies/1798693321942) 🆕 | via UNjobs · construction | – | check | 🟢 High |
 | [International School WASH Consultant, Port Moresby](https://unjobs.org/vacancies/1798650052021) 🆕 | via UNjobs · construction | – | check | 🟢 High |
 | [Engineer, Kyiv](https://unjobs.org/vacancies/1798646497294) 🆕 | via UNjobs · construction | – | check | 🟢 High |
 | [Project Manager (IP3), Sarajevo](https://unjobs.org/vacancies/1797849486258) 🆕 | via UNjobs · Bosnia and Herzegovina | – | check | 🟢 High |
@@ -183,6 +186,7 @@
 | [Physical Infrastructure Program Specialist](https://reliefweb.int/job/4242264/physical-infrastructure-program-specialist) | via ReliefWeb · infrastructure | 2027-01-15 | 15 days | 🟡 Medium |
 | [Client Service Officer – Sewing and Garment Construction](https://reliefweb.int/job/4244441/client-service-officer-sewing-and-garment-construction) | via ReliefWeb · construction | 2027-01-25 | 25 days | 🟡 Medium |
 | [Housing Specialist](https://reliefweb.int/job/4244615/housing-specialist) 🆕 | via ReliefWeb · shelter | 2027-02-28 | 59 days | 🟡 Medium |
+| [Senior Renewable Energy Engineer, Amman](https://unjobs.org/vacancies/1798696850632) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |
 | [Shelter Officer, Gaza](https://unjobs.org/vacancies/1798650043014) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |
 | [WASH, social media and Digital Media Associate, Djibouti](https://unjobs.org/vacancies/1798624889383) 🆕 | via UNjobs · construction | – | check | 🟡 Medium |
 | [Project Manager, Interconnection Projects & Grid Infrastructure Delivery (Senior or Staff), Home Based](https://unjobs.org/vacancies/1798280556053) | via UNjobs · construction | – | check | 🟡 Medium |
