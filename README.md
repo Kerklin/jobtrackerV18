@@ -2,7 +2,7 @@
 
 > ⚠️ **Email not usable: cannot reach Gmail (SMTPServerDisconnected) – see SETUP.md, 'Email problems'**
 
-**271 open jobs** · updated 2027-01-01 · six agents check every 5 minutes · sources working today: 2 of 12 · AI today: 0 of 130 requests
+**275 open jobs** · updated 2027-01-01 · six agents check every 5 minutes · sources working today: 4 of 12 · AI today: 0 of 130 requests
 
 🆕 = found in the last 2 days · 🔴 = 7 days or less left · always confirm the deadline on the official posting. Fit scores, application packs and employer emails are delivered privately to your Gmail and are not shown here.
 
@@ -15,6 +15,7 @@
 | [ET Consultant (DevOps Engineer)](https://unvacancies.org/jobs/e-t-consultant-devops-engineer-WB-39914) | via unvacancies · engineering | 2027-01-04 | 🔴 3 days | 🟢 High |
 | [Project Manager, UNHCR - Livelihood (Alexandria)](https://reliefweb.int/job/4243741/project-manager-unhcr-livelihood-alexandria) | via ReliefWeb · shelter | 2027-01-04 | 🔴 3 days | 🟢 High |
 | [Senior Programme Assistant Engineer (Shelter and Infrastructure)](https://unvacancies.org/jobs/senior-programme-assistant-engineer-shelter-and-infrastructure-OM-24647) | via unvacancies · engineering | 2027-01-04 | 🔴 3 days | 🟢 High |
+| [Education Construction Consultant, 12 Months, Office Based (Open for International Candidates Only)](https://unvacancies.org/jobs/education-construction-consultant-12-months-office-based-port-vila-vanuatu-open-for-international-ca-F-597852) 🆕 | via unvacancies · engineering | 2027-01-06 | 🔴 5 days | 🟢 High |
 | [Senior Housing Rights and Community Expert](https://unvacancies.org/jobs/senior-housing-rights-and-community-expert-t-290816) | via unvacancies · UN-Habitat | 2027-01-06 | 🔴 5 days | 🟢 High |
 | [ICLA Project Manager North West Syria](https://reliefweb.int/job/4242829/icla-project-manager-north-west-syria) | via ReliefWeb · shelter | 2027-01-06 | 🔴 5 days | 🟢 High |
 | [Senior AI Solutions Engineer (Lead Applied AI Officer)](https://unvacancies.org/jobs/senior-ai-solutions-engineer-lead-applied-ai-officer-WB-39739) | via unvacancies · engineering | 2027-01-06 | 🔴 5 days | 🟢 High |
@@ -23,9 +24,11 @@
 | [Senior Project Manager (Implementation)](https://unvacancies.org/jobs/senior-project-manager-implementation-OPS-5617) | via unvacancies · UNOPS | 2027-01-10 | 9 days | 🟢 High |
 | [Project Manager (Infrastructure)](https://unvacancies.org/jobs/project-manager-infrastructure-OPS-5609) | via unvacancies · UNOPS | 2027-01-10 | 9 days | 🟢 High |
 | [Project Manager](https://reliefweb.int/job/4240232/project-manager) | via ReliefWeb · infrastructure | 2027-01-10 | 9 days | 🟢 High |
+| [Social Infrastructure Engineer](https://unvacancies.org/jobs/social-infrastructure-engineer-IC-52824) 🆕 | via unvacancies · engineering | 2027-01-12 | 11 days | 🟢 High |
 | [Project Manager Syria](https://reliefweb.int/job/4242776/project-manager-syria) | via ReliefWeb · construction | 2027-01-13 | 12 days | 🟢 High |
 | [Engineer - Cotabato (Filipino Nationals Only)](https://reliefweb.int/job/4242755/engineer-cotabato-filipino-nationals-only) | via ReliefWeb · engineer | 2027-01-14 | 13 days | 🟢 High |
 | [WASH Coordinator (Nationals Only)](https://reliefweb.int/job/4243062/wash-coordinator-nationals-only) | via ReliefWeb · shelter | 2027-01-16 | 15 days | 🟢 High |
+| [IG Senior Quality Assurance Engineer](https://unvacancies.org/jobs/senior-quality-assurance-engineer-36834058) 🆕 | via unvacancies · engineering | 2027-01-30 | 29 days | 🟢 High |
 | [Housing Counseling Program Manager](https://reliefweb.int/job/4238191/housing-counseling-program-manager) | via ReliefWeb · shelter | 2027-01-31 | 30 days | 🟢 High |
 | [Microsoft 365 Information Architect – SharePoint & Content Governance](https://reliefweb.int/job/4242707/microsoft-365-information-architect-sharepoint-content-governance) | via ReliefWeb · architect | 2027-02-28 | 58 days | 🟢 High |
 | [Applied AI Engineer, Programs](https://reliefweb.int/job/4241253/applied-ai-engineer-programs) | via ReliefWeb · engineer | 2027-02-28 | 58 days | 🟢 High |
@@ -175,6 +178,7 @@
 | [Rehabilitation Senior Technical Officer - Venezuela](https://reliefweb.int/job/4244641/rehabilitation-senior-technical-officer-venezuela) 🆕 | via ReliefWeb · infrastructure | 2027-01-09 | 8 days | 🟡 Medium |
 | [Climate and Housing Specialist](https://unvacancies.org/jobs/climate-and-housing-specialist-t-290437) | via unvacancies · UN-Habitat | 2027-01-10 | 9 days | 🟡 Medium |
 | [Site Engineer Assistant](https://reliefweb.int/job/4242468/site-engineer-assistant) | via ReliefWeb · shelter | 2027-01-10 | 9 days | 🟡 Medium |
+| [Senior Renewable Energy Engineer (Previous applicants are encouraged to reapply)](https://unvacancies.org/jobs/senior-renewable-energy-engineer-previous-applicants-are-encouraged-to-reapply-A-291107) 🆕 | via unvacancies · engineering | 2027-01-13 | 12 days | 🟡 Medium |
 | [Physical Infrastructure Program Specialist](https://reliefweb.int/job/4242264/physical-infrastructure-program-specialist) | via ReliefWeb · infrastructure | 2027-01-15 | 14 days | 🟡 Medium |
 | [Client Service Officer – Sewing and Garment Construction](https://reliefweb.int/job/4244441/client-service-officer-sewing-and-garment-construction) | via ReliefWeb · construction | 2027-01-25 | 24 days | 🟡 Medium |
 | [Housing Specialist](https://reliefweb.int/job/4244615/housing-specialist) | via ReliefWeb · shelter | 2027-02-28 | 58 days | 🟡 Medium |
