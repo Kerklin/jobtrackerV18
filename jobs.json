@@ -6,8 +6,8 @@
     "muted": ""
    },
    "ReliefWeb · infrastructure": {
-    "last_ok": "2026-12-30",
-    "muted": "2026-12-30T2"
+    "last_ok": "2027-01-01",
+    "muted": ""
    },
    "ReliefWeb · shelter": {
     "last_ok": "2026-12-29",
@@ -30,7 +30,7 @@
     "muted": ""
    },
    "unvacancies · UNOPS": {
-    "last_ok": "2026-12-30",
+    "last_ok": "2027-01-01",
     "muted": ""
    },
    "unvacancies · UN-Habitat": {
@@ -1673,15 +1673,6 @@
    "status": "open"
   },
   {
-   "title": "Procurement and Contract Management Engineer",
-   "info": "via unvacancies · engineering",
-   "link": "https://unvacancies.org/jobs/procurement-and-contract-management-engineer-OPS-5336",
-   "deadline": "2026-12-01",
-   "fit": "High",
-   "found": "2026-11-27",
-   "status": "open"
-  },
-  {
    "title": "ET Consultant, Investment Analyst, Infrastructure",
    "info": "via unvacancies · engineering",
    "link": "https://unvacancies.org/jobs/e-t-consultant-investment-analyst-infrastructure-panama-WB-39616",
@@ -1750,15 +1741,6 @@
    "link": "https://unvacancies.org/jobs/charging-infrastructure-transport-data-consultant-P-289005",
    "deadline": "2026-12-04",
    "fit": "Medium",
-   "found": "2026-11-26",
-   "status": "open"
-  },
-  {
-   "title": "Procurement and Contract Management Engineer, Port Moresby",
-   "info": "via UNjobs · construction",
-   "link": "https://unjobs.org/vacancies/1795651287318",
-   "deadline": "2026-12-01",
-   "fit": "High",
    "found": "2026-11-26",
    "status": "open"
   },
@@ -2164,15 +2146,6 @@
    "link": "https://unjobs.org/vacancies/1794859325838",
    "deadline": "",
    "fit": "Medium",
-   "found": "2026-11-17",
-   "status": "open"
-  },
-  {
-   "title": "Advisor, Financial Systems & Digital Infrastructure",
-   "info": "via unvacancies · UNOPS",
-   "link": "https://unvacancies.org/jobs/advisor-financial-systems-digital-infrastructure-OPS-5172",
-   "deadline": "2026-12-01",
-   "fit": "High",
    "found": "2026-11-17",
    "status": "open"
   },
